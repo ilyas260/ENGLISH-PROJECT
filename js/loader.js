@@ -38,13 +38,15 @@
         if (target) target.innerHTML = markup;
       });
 
+      // Generated course pack: make COURSE_DATA available before app.js boots.
       await Promise.all(DATA_FILES.map(async ([url, key]) => {
         const response = await fetch(url, { cache: 'no-cache' });
         if (!response.ok) throw new Error(`Failed to load ${url} (${response.status})`);
         window[key] = await response.json();
       }));
 
-      // app.js is loaded last: all of its DOM references and data now exist.
+      // i18n and app.js loaded in sequence: DOM references and data now exist.
+      await loadScript('js/i18n.js');
       await loadScript('js/app.js');
     } catch (error) {
       console.error('Modular loader error:', error);
