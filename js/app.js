@@ -455,8 +455,40 @@ function cleanString(str) {
   return str.toString()
     .trim()
     .toLowerCase()
-    .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()?"']/g, '')
-    .replace(/\s+/g, ' ');
+    .replace(/[\u2018\u2019\u02BC`´]/g, "'") // curly apostrophes → straight
+    .replace(/'/g, '')                       // "don't" and "dont" match
+    .replace(/[^a-z0-9]+/g, ' ')             // punctuation / symbols / hyphens
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function parseAnswerList(value) {
+  if (!value) return [];
+  if (Array.isArray(value)) return value.filter(v => typeof v === 'string' && v.trim());
+  if (typeof value === 'string') {
+    try {
+      const parsed = JSON.parse(value);
+      return Array.isArray(parsed) ? parsed.filter(v => typeof v === 'string' && v.trim()) : [];
+    } catch (e) {
+      return [];
+    }
+  }
+  return [];
+}
+
+// Same words in a different order should still count as a correct answer.
+function tokenSetMatch(a, b) {
+  const left = a.split(' ').filter(Boolean).sort();
+  const right = b.split(' ').filter(Boolean).sort();
+  return left.length > 1 && left.length === right.length && left.every((word, i) => word === right[i]);
+}
+
+function isTypoMatch(a, b) {
+  if (!a || !b) return false;
+  const length = Math.max(a.length, b.length);
+  if (length < 4) return false;
+  const allowed = length <= 6 ? 1 : 2;
+  return levenshteinDistance(a, b) <= allowed;
 }
 
 function levenshteinDistance(a, b) {
@@ -486,34 +518,22 @@ function levenshteinDistance(a, b) {
  */
 function evaluateAnswer(userAnswer, exercise) {
   const cleanUser = cleanString(userAnswer);
-  const cleanCorrect = cleanString(exercise.correct_answer);
+  if (!cleanUser) return 'wrong';
 
-  // Exact Match
-  if (cleanUser === cleanCorrect) {
-    return 'correct';
-  }
+  // Every legitimate variant gets FULL credit, not just the single canonical
+  // answer. Synonyms such as "bookstore"/"bookshop" live in this list.
+  const accepted = [exercise.correct_answer, ...parseAnswerList(exercise.accepted_answers_json)]
+    .map(cleanString)
+    .filter(Boolean);
 
-  // Check explicit close answers list from PostgreSQL JSONB
-  let closeAnswers = exercise.close_answers_json || [];
-  if (typeof closeAnswers === 'string') {
-    try { closeAnswers = JSON.parse(closeAnswers); } catch (e) { closeAnswers = []; }
-  }
+  if (accepted.includes(cleanUser)) return 'correct';
+  if (accepted.some(answer => tokenSetMatch(cleanUser, answer))) return 'correct';
 
-  for (const alt of closeAnswers) {
-    if (cleanUser === cleanString(alt)) {
-      return 'close';
-    }
-  }
-
-  // Levenshtein fuzzy distance tolerance (for typos in fill-in-the-blank)
-  if (cleanCorrect.length >= 4) {
-    const dist = levenshteinDistance(cleanUser, cleanCorrect);
-    // Allow 1 typo for 4-6 chars, up to 2 typos for 7+ chars
-    const maxAllowedDist = cleanCorrect.length <= 6 ? 1 : 2;
-    if (dist <= maxAllowedDist) {
-      return 'close';
-    }
-  }
+  // Near misses (typos, wrong word) earn partial credit.
+  const close = parseAnswerList(exercise.close_answers_json).map(cleanString).filter(Boolean);
+  if (close.includes(cleanUser)) return 'close';
+  if (accepted.some(answer => isTypoMatch(cleanUser, answer))) return 'close';
+  if (close.some(answer => isTypoMatch(cleanUser, answer))) return 'close';
 
   return 'wrong';
 }
@@ -780,31 +800,60 @@ async function fetchStickersList() {
   }
 }
 
+// Generated course pack loaded by js/loader.js (also usable without the DB)
+function getGeneratedThemes() {
+  const pack = window.COURSE_DATA;
+  return (pack && Array.isArray(pack.themes)) ? pack.themes : [];
+}
+
+function getGeneratedExercises(themeId) {
+  const pack = window.COURSE_DATA;
+  return (pack && pack.exercises && pack.exercises[themeId]) || [];
+}
+
 async function loadThemes() {
+  const generated = getGeneratedThemes().map(withNormalizedLevel);
   try {
     const res = await fetch(`${API_BASE}/api/themes`);
     if (res.ok) {
       const data = await res.json();
-      state.themes = data.map(withNormalizedLevel);
+      const dbIds = new Set(data.map(t => t.id));
+      // Courses seeded in PostgreSQL win; newly generated ones fill the gaps.
+      state.themes = [
+        ...data.map(withNormalizedLevel),
+        ...generated.filter(t => !dbIds.has(t.id))
+      ];
       return;
     }
   } catch (err) {
     console.warn('Using fallback themes:', err.message);
   }
-  state.themes = FALLBACK_THEMES.map(withNormalizedLevel);
+  state.themes = FALLBACK_THEMES.map(withNormalizedLevel)
+    .concat(generated.filter(t => !FALLBACK_THEMES.some(f => f.id === t.id)));
 }
 
 async function loadThemeExercises(themeId) {
+  const generated = getGeneratedExercises(themeId);
   try {
     const res = await fetch(`${API_BASE}/api/themes/${themeId}/exercises`);
     if (res.ok) {
       const data = await res.json();
-      return data.exercises;
+      if (data.exercises && data.exercises.length > 0) {
+        // Older API versions may not expose accepted_answers_json yet – the
+        // generated pack supplies those variants so grading stays generous.
+        const variantsById = new Map(generated.map(e => [e.id, e.accepted_answers_json]));
+        return data.exercises.map(ex => {
+          const variants = variantsById.get(ex.id);
+          return (variants && parseAnswerList(ex.accepted_answers_json).length === 0)
+            ? { ...ex, accepted_answers_json: variants }
+            : ex;
+        });
+      }
     }
   } catch (err) {
     console.warn('Using fallback exercises for theme', themeId);
   }
-  return FALLBACK_EXERCISES[themeId] || FALLBACK_EXERCISES[1];
+  return generated.length ? generated : (FALLBACK_EXERCISES[themeId] || FALLBACK_EXERCISES[1]);
 }
 
 async function saveScoreToBackend(themeId, score) {
@@ -986,6 +1035,8 @@ function renderDashboard() {
   if (DOM.levelCounterBadge) {
     DOM.levelCounterBadge.textContent = `${filteredThemes.length} Theme${filteredThemes.length > 1 ? 's' : ''} (${activeLevel})`;
   }
+  const showAllLabel = document.querySelector('#btnSeeAllThemes span');
+  if (showAllLabel) showAllLabel.textContent = `Show all (${state.themes.length})`;
 
   if (filteredThemes.length === 0) {
     DOM.themesGrid.innerHTML = `

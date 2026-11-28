@@ -1,0 +1,5763 @@
+{
+  "generatedBy": "generate_courses.js",
+  "totalThemes": 25,
+  "totalExercises": 300,
+  "themes": [
+    {
+      "id": 101,
+      "title": "A1 Greetings & Introductions",
+      "description": "Say hello, introduce yourself, ask simple questions and reply politely in everyday English.",
+      "color_theme": "emerald",
+      "icon": "fa-handshake",
+      "level": "A1",
+      "lesson_title": "Lesson A1: A1 Greetings & Introductions",
+      "lesson_content": "<h3>Greetings</h3>\n<p>• Good morning / Good afternoon / Good evening are time-based greetings</p>\n<p>• Hi and Hello are informal and used at any time</p>\n<hr class=\"my-3 border-black\">\n<h3>Introducing yourself</h3>\n<p>• My name is Sara. / I am Sara. / I am from Morocco.</p>\n<p>• Nice to meet you is said when you meet someone for the first time</p>\n<hr class=\"my-3 border-black\">\n<h3>Basic questions</h3>\n<p>• How are you? → I am fine, thank you.</p>\n<p>• What is your name? / How old are you? / Where are you from?</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 102,
+      "title": "A1 Numbers, Days, Dates & Time",
+      "description": "Count, tell the time, name the days and months, and use at / on / in correctly.",
+      "color_theme": "sky",
+      "icon": "fa-calendar-days",
+      "level": "A1",
+      "lesson_title": "Lesson A1: A1 Numbers, Days, Dates & Time",
+      "lesson_content": "<h3>Numbers</h3>\n<p>• Thirteen to nineteen end in -teen</p>\n<p>• Twenty, thirty, forty (no u), fifty</p>\n<hr class=\"my-3 border-black\">\n<h3>Days and months</h3>\n<p>• Days and months always start with a capital letter</p>\n<p>• We say on Monday, in April, in 1998</p>\n<hr class=\"my-3 border-black\">\n<h3>Telling the time</h3>\n<p>• At is used for clock times: at 8:00</p>\n<p>• Quarter past = 15 minutes after, half past = 30 minutes after</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 103,
+      "title": "A1 Family, People & Possession",
+      "description": "Family vocabulary, have got, possessive apostrophes and possessive pronouns.",
+      "color_theme": "indigo",
+      "icon": "fa-people-roof",
+      "level": "A1",
+      "lesson_title": "Lesson A1: A1 Family, People & Possession",
+      "lesson_content": "<h3>Family words</h3>\n<p>• mother / father / parents</p>\n<p>• brother / sister / grandparents</p>\n<p>• uncle / aunt / cousin</p>\n<hr class=\"my-3 border-black\">\n<h3>Have got</h3>\n<p>• I / you / we / they have got</p>\n<p>• he / she / it has got</p>\n<p>• negative: have not got (haven't got)</p>\n<hr class=\"my-3 border-black\">\n<h3>Possession</h3>\n<p>• Sarahs book → Sarah's book</p>\n<p>• plural: the students books → the students' books</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 104,
+      "title": "A1 Food, Drink & Restaurant Basics",
+      "description": "Order food politely, count and uncount nouns, and use some / any correctly.",
+      "color_theme": "orange",
+      "icon": "fa-utensils",
+      "level": "A1",
+      "lesson_title": "Lesson A1: A1 Food, Drink & Restaurant Basics",
+      "lesson_content": "<h3>Ordering</h3>\n<p>• I'd like a sandwich, please. / Can I have some water? / Could I have the bill, please?</p>\n<hr class=\"my-3 border-black\">\n<h3>Countable &amp; uncountable</h3>\n<p>• a banana / two bananas but some water, some rice (no plural)</p>\n<hr class=\"my-3 border-black\">\n<h3>Some and any</h3>\n<p>• We usually use some in positive sentences and any in negatives and questions</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 105,
+      "title": "A1 Daily Routines & Present Simple",
+      "description": "Talk about habits with the Present Simple, third-person -s and frequency adverbs.",
+      "color_theme": "blue",
+      "icon": "fa-clock",
+      "level": "A1",
+      "lesson_title": "Lesson A1: A1 Daily Routines & Present Simple",
+      "lesson_content": "<h3>Present Simple</h3>\n<p>• Use for routines and facts: I work / She works</p>\n<p>• Negatives: do not (don't), does not (doesn't)</p>\n<hr class=\"my-3 border-black\">\n<h3>Third person</h3>\n<p>• He / she / it + verb-s: wakes, goes, watches, does</p>\n<hr class=\"my-3 border-black\">\n<h3>Frequency</h3>\n<p>• always (100%) → usually → often → sometimes → rarely → never (0%)</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 106,
+      "title": "A2 Past Simple & Irregular Verbs",
+      "description": "Master the most common irregular verbs in the Past Simple and Past Participle forms.",
+      "color_theme": "amber",
+      "icon": "fa-bolt",
+      "level": "A2",
+      "lesson_title": "Lesson A2: A2 Past Simple & Irregular Verbs",
+      "lesson_content": "<h3>Past Simple</h3>\n<p>• Use for finished actions: I went yesterday. Regular verbs add -ed: worked, played</p>\n<hr class=\"my-3 border-black\">\n<h3>Irregular verbs</h3>\n<p>• go → went → gone</p>\n<p>• see → saw → seen</p>\n<p>• eat → ate → eaten</p>\n<p>• take → took → taken</p>\n<hr class=\"my-3 border-black\">\n<h3>Negatives &amp; questions</h3>\n<p>• did not (didnt) + base form: He didnt go.</p>\n<p>• Did you see him?</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 107,
+      "title": "A2 There Was / There Were & Places",
+      "description": "Describe towns, rooms and locations in the past with prepositions of place.",
+      "color_theme": "cyan",
+      "icon": "fa-map-location-dot",
+      "level": "A2",
+      "lesson_title": "Lesson A2: A2 There Was / There Were & Places",
+      "lesson_content": "<h3>There was / were</h3>\n<p>• There was + singular</p>\n<p>• There were + plural</p>\n<p>• There wasn't / There weren't for negatives</p>\n<hr class=\"my-3 border-black\">\n<h3>Prepositions of place</h3>\n<p>• in, on, under, behind, next to, between, in front of, opposite</p>\n<hr class=\"my-3 border-black\">\n<h3>Directions</h3>\n<p>• Turn left / right</p>\n<p>• Go straight ahead</p>\n<p>• Its next to the bank</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 108,
+      "title": "A2 Comparatives & Superlatives",
+      "description": "Compare people and things with -er / -est, more / most, as...as and than.",
+      "color_theme": "purple",
+      "icon": "fa-arrow-up-right-dots",
+      "level": "A2",
+      "lesson_title": "Lesson A2: A2 Comparatives & Superlatives",
+      "lesson_content": "<h3>Short adjectives</h3>\n<p>• big → bigger → the biggest</p>\n<p>• Add -er / -est; double the last consonant when needed</p>\n<hr class=\"my-3 border-black\">\n<h3>Long adjectives</h3>\n<p>• interesting → more interesting → the most interesting</p>\n<hr class=\"my-3 border-black\">\n<h3>Irregular forms</h3>\n<p>• good → better → the best</p>\n<p>• bad → worse → the worst</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 109,
+      "title": "A2 Can, Must, Should & Have To",
+      "description": "Use modals for ability, obligation, advice, permission and possibility.",
+      "color_theme": "teal",
+      "icon": "fa-universal-access",
+      "level": "A2",
+      "lesson_title": "Lesson A2: A2 Can, Must, Should & Have To",
+      "lesson_content": "<h3>Form</h3>\n<p>• modal + bare infinitive: can go, must go, should go (never must to go)</p>\n<hr class=\"my-3 border-black\">\n<h3>Meaning</h3>\n<p>• can = ability</p>\n<p>• must / have to = obligation</p>\n<p>• should = advice</p>\n<p>• might = possibility</p>\n<hr class=\"my-3 border-black\">\n<h3>Politeness</h3>\n<p>• Could you...? / May I...? are polite requests and permission questions</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 110,
+      "title": "A2 Shopping, Clothes & Money",
+      "description": "Buy clothes, ask about prices and sizes, pay and complain politely in a shop.",
+      "color_theme": "lime",
+      "icon": "fa-bag-shopping",
+      "level": "A2",
+      "lesson_title": "Lesson A2: A2 Shopping, Clothes & Money",
+      "lesson_content": "<h3>Useful questions</h3>\n<p>• How much is it? / Do you have this in a bigger size? / Can I help you?</p>\n<hr class=\"my-3 border-black\">\n<h3>Shopping words</h3>\n<p>• checkout, receipt, discount, fitting room, customer, price tag</p>\n<hr class=\"my-3 border-black\">\n<h3>Clothes</h3>\n<p>• a jumper (UK) = a sweater (US)</p>\n<p>• trainers (UK) = sneakers (US)</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 111,
+      "title": "B1 Present Perfect & Life Experience",
+      "description": "Talk about experiences, unfinished time and recent results with have/has + past participle.",
+      "color_theme": "blue",
+      "icon": "fa-clock-rotate-left",
+      "level": "B1",
+      "lesson_title": "Lesson B1: B1 Present Perfect & Life Experience",
+      "lesson_content": "<h3>Form</h3>\n<p>• have / has + past participle: I have lived</p>\n<p>• She has written</p>\n<p>• They have not (haven't) finished</p>\n<hr class=\"my-3 border-black\">\n<h3>For &amp; since</h3>\n<p>• for + period of time (for three years)</p>\n<p>• since + starting point (since 2020)</p>\n<hr class=\"my-3 border-black\">\n<h3>Signal words</h3>\n<p>• ever, never, already, yet, just, twice — exact finished times go with Past Simple, not Present Perfect</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 112,
+      "title": "B1 Future Forms: Will, Going To & Arrangements",
+      "description": "Choose the right future form for predictions, plans, spontaneous decisions and timetables.",
+      "color_theme": "indigo",
+      "icon": "fa-calendar-check",
+      "level": "B1",
+      "lesson_title": "Lesson B1: B1 Future Forms: Will, Going To & Arrangements",
+      "lesson_content": "<h3>Will</h3>\n<p>• Spontaneous decisions and predictions: I think it will rain</p>\n<p>• Dont worry, Ill help</p>\n<hr class=\"my-3 border-black\">\n<h3>Going to</h3>\n<p>• Plans made before speaking and evidence now: Look at the clouds, its going to rain</p>\n<hr class=\"my-3 border-black\">\n<h3>Present Continuous</h3>\n<p>• Fixed personal arrangements: Im meeting Tom at six</p>\n<p>• Timetables use Present Simple: The train leaves at six</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 113,
+      "title": "B1 Zero, First & Second Conditionals",
+      "description": "Use real and unreal conditionals correctly with if, unless and when.",
+      "color_theme": "orange",
+      "icon": "fa-code-branch",
+      "level": "B1",
+      "lesson_title": "Lesson B1: B1 Zero, First & Second Conditionals",
+      "lesson_content": "<h3>Zero</h3>\n<p>• If + present, present — general truths: If you heat ice, it melts</p>\n<hr class=\"my-3 border-black\">\n<h3>First</h3>\n<p>• If + present, will + base — real future: If it rains, we will stay home</p>\n<hr class=\"my-3 border-black\">\n<h3>Second</h3>\n<p>• If + past, would + base — unreal present: If I were rich, I would travel</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 114,
+      "title": "B1 Travel, Directions & Hotels",
+      "description": "Navigate airports, book accommodation, ask for directions and talk about journeys.",
+      "color_theme": "cyan",
+      "icon": "fa-plane-departure",
+      "level": "B1",
+      "lesson_title": "Lesson B1: B1 Travel, Directions & Hotels",
+      "lesson_content": "<h3>At the airport</h3>\n<p>• boarding pass, check-in, luggage, window seat, delay, gate</p>\n<hr class=\"my-3 border-black\">\n<h3>Directions</h3>\n<p>• Could you tell me the way to...? / Go straight ahead / Turn left at the lights</p>\n<hr class=\"my-3 border-black\">\n<h3>Hotels</h3>\n<p>• book a room, check in, check out, single / double room, breakfast included</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 115,
+      "title": "B1 Linking Words & Phrasal Verbs",
+      "description": "Connect ideas with because, although, however, and use common phrasal verbs.",
+      "color_theme": "violet",
+      "icon": "fa-link",
+      "level": "B1",
+      "lesson_title": "Lesson B1: B1 Linking Words & Phrasal Verbs",
+      "lesson_content": "<h3>Cause &amp; contrast</h3>\n<p>• because / as / since → cause</p>\n<p>• although / however / despite → contrast</p>\n<hr class=\"my-3 border-black\">\n<h3>Phrasal verbs</h3>\n<p>• look after = care for</p>\n<p>• give up = stop trying</p>\n<p>• find out = discover</p>\n<p>• put off = postpone</p>\n<hr class=\"my-3 border-black\">\n<h3>Prepositions after verbs</h3>\n<p>• look forward to + -ing</p>\n<p>• succeed in + -ing</p>\n<p>• result in + noun</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 116,
+      "title": "B2 Third & Mixed Conditionals",
+      "description": "Discuss unreal past situations, regrets and their present consequences.",
+      "color_theme": "purple",
+      "icon": "fa-rotate-left",
+      "level": "B2",
+      "lesson_title": "Lesson B2: B2 Third & Mixed Conditionals",
+      "lesson_content": "<h3>Third conditional</h3>\n<p>• If + past perfect, would have + past participle: If I had known, I would have told you</p>\n<hr class=\"my-3 border-black\">\n<h3>Mixed conditionals</h3>\n<p>• Past condition → present result: If he had trained, he would be a champion now</p>\n<hr class=\"my-3 border-black\">\n<h3>Inversion</h3>\n<p>• Had I known, I would have acted differently (formal, no if)</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 117,
+      "title": "B2 Passive Voice & Reported Speech",
+      "description": "Write formal passive sentences and report what people said, asked and commanded.",
+      "color_theme": "slate",
+      "icon": "fa-arrow-right-arrow-left",
+      "level": "B2",
+      "lesson_title": "Lesson B2: B2 Passive Voice & Reported Speech",
+      "lesson_content": "<h3>Passive voice</h3>\n<p>• be + past participle: was written, is being repaired, has been finished, will be announced</p>\n<hr class=\"my-3 border-black\">\n<h3>Reported statements</h3>\n<p>• Present → past: \"I am tired\" → He said he was tired</p>\n<p>• will → would, can → could</p>\n<hr class=\"my-3 border-black\">\n<h3>Reported questions</h3>\n<p>• Use statement word order: She asked where I lived (not where did I live)</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 118,
+      "title": "B2 Business Emails, Meetings & Negotiation",
+      "description": "Sound professional in emails, meetings and negotiations with polished corporate phrases.",
+      "color_theme": "indigo",
+      "icon": "fa-briefcase",
+      "level": "B2",
+      "lesson_title": "Lesson B2: B2 Business Emails, Meetings & Negotiation",
+      "lesson_content": "<h3>Email etiquette</h3>\n<p>• Dear Mr. Smith / I hope this email finds you well / Please find attached / Kind regards</p>\n<hr class=\"my-3 border-black\">\n<h3>Meeting language</h3>\n<p>• touch base, circle back, elaborate, with all due respect, ballpark figure</p>\n<hr class=\"my-3 border-black\">\n<h3>Negotiation</h3>\n<p>• win-win, deadline, step down, on the same page, a mutually beneficial outcome</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 119,
+      "title": "B2 Advanced Modals & Deductions",
+      "description": "Make deductions and talk about regrets, criticism and past possibilities.",
+      "color_theme": "rose",
+      "icon": "fa-magnifying-glass",
+      "level": "B2",
+      "lesson_title": "Lesson B2: B2 Advanced Modals & Deductions",
+      "lesson_content": "<h3>Present deduction</h3>\n<p>• must = certain</p>\n<p>• might / may / could = possible</p>\n<p>• can't = impossible</p>\n<hr class=\"my-3 border-black\">\n<h3>Past deduction</h3>\n<p>• must have + past participle (certain)</p>\n<p>• might have (possible)</p>\n<p>• can't have (impossible)</p>\n<hr class=\"my-3 border-black\">\n<h3>Regret &amp; criticism</h3>\n<p>• should have + past participle</p>\n<p>• neednt have (unnecessary but done)</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 120,
+      "title": "B2 Collocations & Nuanced Vocabulary",
+      "description": "Use precise word combinations and distinguish commonly confused advanced words.",
+      "color_theme": "teal",
+      "icon": "fa-gem",
+      "level": "B2",
+      "lesson_title": "Lesson B2: B2 Collocations & Nuanced Vocabulary",
+      "lesson_content": "<h3>Collocations</h3>\n<p>• make a decision</p>\n<p>• commit a crime</p>\n<p>• play a key role</p>\n<p>• achieve a goal</p>\n<p>• mitigate a risk</p>\n<hr class=\"my-3 border-black\">\n<h3>Confusables</h3>\n<p>• affect (verb) vs effect (noun)</p>\n<p>• sensible vs sensitive</p>\n<p>• impact / influence</p>\n<hr class=\"my-3 border-black\">\n<h3>Precision</h3>\n<p>• reliable, nuanced, meticulous, resilient, ambiguous, pragmatic</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 121,
+      "title": "C1 Inversion & Emphatic Structures",
+      "description": "Master negative inversion, correlatives and dramatic emphasis for advanced writing.",
+      "color_theme": "rose",
+      "icon": "fa-arrow-rotate-up-right",
+      "level": "C1",
+      "lesson_title": "Lesson C1: C1 Inversion & Emphatic Structures",
+      "lesson_content": "<h3>Negative inversion</h3>\n<p>• Seldom / Rarely / Little / Hardly / Scarcely + auxiliary + subject: Seldom have I seen...</p>\n<hr class=\"my-3 border-black\">\n<h3>Correlatives</h3>\n<p>• Not only did she pass..., but she also...</p>\n<p>• No sooner had he left than...</p>\n<hr class=\"my-3 border-black\">\n<h3>Formal warnings</h3>\n<p>• Under no circumstances should you...</p>\n<p>• Never before had we...</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 122,
+      "title": "C1 Cleft Sentences & Complex Relative Clauses",
+      "description": "Focus information precisely with cleft structures and advanced relative clauses.",
+      "color_theme": "purple",
+      "icon": "fa-scissors",
+      "level": "C1",
+      "lesson_title": "Lesson C1: C1 Cleft Sentences & Complex Relative Clauses",
+      "lesson_content": "<h3>Cleft sentences</h3>\n<p>• It was John who solved it</p>\n<p>• What surprised me was his honesty</p>\n<p>• Its the price that worries me</p>\n<hr class=\"my-3 border-black\">\n<h3>Defining relatives</h3>\n<p>• who / whom / whose / which / that — no commas; that can replace who or which</p>\n<hr class=\"my-3 border-black\">\n<h3>Non-defining relatives</h3>\n<p>• Separated by commas; which can refer to a whole clause: He lied, which surprised us</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 123,
+      "title": "C1 Subjunctive & Formal Conditionals",
+      "description": "Use the subjunctive, inverted conditionals and highly formal connectors.",
+      "color_theme": "indigo",
+      "icon": "fa-feather-pointed",
+      "level": "C1",
+      "lesson_title": "Lesson C1: C1 Subjunctive & Formal Conditionals",
+      "lesson_content": "<h3>Subjunctive</h3>\n<p>• It is vital that he be present</p>\n<p>• I suggest that she be promoted — base form, no -s</p>\n<hr class=\"my-3 border-black\">\n<h3>Inverted conditionals</h3>\n<p>• Had I known...</p>\n<p>• Should you need help...</p>\n<p>• Were it not for...</p>\n<hr class=\"my-3 border-black\">\n<h3>Formal connectors</h3>\n<p>• notwithstanding, albeit, hence, provided that, were it not for</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 124,
+      "title": "C1 Advanced Lexis & Register",
+      "description": "Choose precise, sophisticated vocabulary and match the level of formality.",
+      "color_theme": "amber",
+      "icon": "fa-book-open-reader",
+      "level": "C1",
+      "lesson_title": "Lesson C1: C1 Advanced Lexis & Register",
+      "lesson_content": "<h3>Precision</h3>\n<p>• transient, nuanced, meticulous, resilient, ambiguous, pragmatic</p>\n<hr class=\"my-3 border-black\">\n<h3>Register</h3>\n<p>• colloquial = conversational</p>\n<p>• formal writing prefers respond, assist, hence, mitigate</p>\n<hr class=\"my-3 border-black\">\n<h3>Confusables</h3>\n<p>• apathetic vs empathetic</p>\n<p>• sensible vs sensitive</p>\n<p>• affect vs effect</p>",
+      "exercise_count": 12
+    },
+    {
+      "id": 125,
+      "title": "C1 Idioms, Rhetoric & Literary Devices",
+      "description": "Decipher advanced idioms and recognise metaphor, simile, irony and hyperbole.",
+      "color_theme": "emerald",
+      "icon": "fa-masks-theater",
+      "level": "C1",
+      "lesson_title": "Lesson C1: C1 Idioms, Rhetoric & Literary Devices",
+      "lesson_content": "<h3>Literary idioms</h3>\n<p>• play devils advocate</p>\n<p>• a double-edged sword</p>\n<p>• a pyrrhic victory</p>\n<p>• the lions share</p>\n<hr class=\"my-3 border-black\">\n<h3>Figures of speech</h3>\n<p>• metaphor (direct comparison)</p>\n<p>• simile (like / as)</p>\n<p>• hyperbole (exaggeration)</p>\n<p>• irony</p>\n<hr class=\"my-3 border-black\">\n<h3>Typical phrases</h3>\n<p>• through the grapevine</p>\n<p>• take it with a grain of salt</p>\n<p>• the ball is in your court</p>",
+      "exercise_count": 12
+    }
+  ],
+  "exercises": {
+    "101": [
+      {
+        "id": 10101,
+        "theme_id": 101,
+        "question_type": "multiple_choice",
+        "question_text": "Which phrase is a morning greeting?",
+        "options_json": [
+          "Good morning",
+          "Good night",
+          "Sweet dreams",
+          "See you later"
+        ],
+        "correct_answer": "Good morning",
+        "accepted_answers_json": [
+          "Good morning",
+          "Hello, good morning"
+        ],
+        "close_answers_json": [
+          "hi"
+        ]
+      },
+      {
+        "id": 10102,
+        "theme_id": 101,
+        "question_type": "fill_blank",
+        "question_text": "Complete the introduction: \"My name ___ Sara.\"",
+        "options_json": [],
+        "correct_answer": "is",
+        "accepted_answers_json": [
+          "is",
+          "'s"
+        ],
+        "close_answers_json": [
+          "are",
+          "am"
+        ]
+      },
+      {
+        "id": 10103,
+        "theme_id": 101,
+        "question_type": "true_false",
+        "question_text": "\"How are you?\" asks about a person's health or mood.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10104,
+        "theme_id": 101,
+        "question_type": "multiple_choice",
+        "question_text": "Someone says \"Nice to meet you.\" What is a natural reply?",
+        "options_json": [
+          "Nice to meet you too",
+          "I am fine, thanks",
+          "Good night",
+          "See you"
+        ],
+        "correct_answer": "Nice to meet you too",
+        "accepted_answers_json": [
+          "Nice to meet you too",
+          "Nice to meet you as well",
+          "Likewise",
+          "You too"
+        ],
+        "close_answers_json": [
+          "nice to meet you"
+        ]
+      },
+      {
+        "id": 10105,
+        "theme_id": 101,
+        "question_type": "fill_blank",
+        "question_text": "Ask the question: \"___ old are you?\"",
+        "options_json": [],
+        "correct_answer": "How",
+        "accepted_answers_json": [
+          "How",
+          "How old"
+        ],
+        "close_answers_json": [
+          "What"
+        ]
+      },
+      {
+        "id": 10106,
+        "theme_id": 101,
+        "question_type": "multiple_choice",
+        "question_text": "Which is a polite way to say goodbye?",
+        "options_json": [
+          "Goodbye",
+          "Hi",
+          "Hello",
+          "Hey"
+        ],
+        "correct_answer": "Goodbye",
+        "accepted_answers_json": [
+          "Goodbye",
+          "Bye",
+          "Good bye",
+          "See you"
+        ],
+        "close_answers_json": [
+          "hello"
+        ]
+      },
+      {
+        "id": 10107,
+        "theme_id": 101,
+        "question_type": "true_false",
+        "question_text": "\"What is your name?\" means \"How old are you?\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "False",
+        "accepted_answers_json": [
+          "False",
+          "f",
+          "no",
+          "incorrect",
+          "wrong",
+          "faux"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10108,
+        "theme_id": 101,
+        "question_type": "fill_blank",
+        "question_text": "Complete: \"I ___ from Morocco.\" (origin)",
+        "options_json": [],
+        "correct_answer": "am",
+        "accepted_answers_json": [
+          "am",
+          "'m",
+          "am from"
+        ],
+        "close_answers_json": [
+          "is",
+          "are"
+        ]
+      },
+      {
+        "id": 10109,
+        "theme_id": 101,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct response to \"How are you?\"",
+        "options_json": [
+          "I'm fine, thank you",
+          "My name is Tom",
+          "I am 20",
+          "It's a book"
+        ],
+        "correct_answer": "I'm fine, thank you",
+        "accepted_answers_json": [
+          "I'm fine, thank you",
+          "Fine, thanks",
+          "I'm good, thank you",
+          "Very well, thanks"
+        ],
+        "close_answers_json": [
+          "fine"
+        ]
+      },
+      {
+        "id": 10110,
+        "theme_id": 101,
+        "question_type": "fill_blank",
+        "question_text": "\"___ do you live?\" — \"In Casablanca.\"",
+        "options_json": [],
+        "correct_answer": "Where",
+        "accepted_answers_json": [
+          "Where",
+          "Where about"
+        ],
+        "close_answers_json": [
+          "What"
+        ]
+      },
+      {
+        "id": 10111,
+        "theme_id": 101,
+        "question_type": "true_false",
+        "question_text": "In English, \"Hi\" is an informal way to say \"Hello\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10112,
+        "theme_id": 101,
+        "question_type": "multiple_choice",
+        "question_text": "Which phrase introduces yourself formally?",
+        "options_json": [
+          "I'm pleased to meet you. My name is Mr. Ali.",
+          "Yo, what's up?",
+          "Hey dude",
+          "Ciao"
+        ],
+        "correct_answer": "I'm pleased to meet you. My name is Mr. Ali.",
+        "accepted_answers_json": [
+          "I'm pleased to meet you. My name is Mr. Ali.",
+          "Pleased to meet you, my name is Mr. Ali",
+          "Nice to meet you, I am Mr. Ali"
+        ],
+        "close_answers_json": [
+          "my name is ali"
+        ]
+      }
+    ],
+    "102": [
+      {
+        "id": 10201,
+        "theme_id": 102,
+        "question_type": "fill_blank",
+        "question_text": "What number comes after twelve? ___",
+        "options_json": [],
+        "correct_answer": "Thirteen",
+        "accepted_answers_json": [
+          "Thirteen",
+          "13"
+        ],
+        "close_answers_json": [
+          "fourteen"
+        ]
+      },
+      {
+        "id": 10202,
+        "theme_id": 102,
+        "question_type": "multiple_choice",
+        "question_text": "Which is the correct spelling of the day after Monday?",
+        "options_json": [
+          "Tuedsay",
+          "Tuesday",
+          "Tusday",
+          "Tewesday"
+        ],
+        "correct_answer": "Tuesday",
+        "accepted_answers_json": [
+          "Tuesday"
+        ],
+        "close_answers_json": [
+          "thursday"
+        ]
+      },
+      {
+        "id": 10203,
+        "theme_id": 102,
+        "question_type": "true_false",
+        "question_text": "Days of the week in English start with a capital letter.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10204,
+        "theme_id": 102,
+        "question_type": "fill_blank",
+        "question_text": "The meeting starts ___ 9:00 AM.",
+        "options_json": [],
+        "correct_answer": "at",
+        "accepted_answers_json": [
+          "at"
+        ],
+        "close_answers_json": [
+          "on",
+          "in"
+        ]
+      },
+      {
+        "id": 10205,
+        "theme_id": 102,
+        "question_type": "multiple_choice",
+        "question_text": "We use \"on\" with...",
+        "options_json": [
+          "days and dates",
+          "clock times",
+          "only months",
+          "only years"
+        ],
+        "correct_answer": "days and dates",
+        "accepted_answers_json": [
+          "days and dates",
+          "days",
+          "dates"
+        ],
+        "close_answers_json": [
+          "months"
+        ]
+      },
+      {
+        "id": 10206,
+        "theme_id": 102,
+        "question_type": "fill_blank",
+        "question_text": "It is half past eight. Write the time in numbers: ___",
+        "options_json": [],
+        "correct_answer": "8:30",
+        "accepted_answers_json": [
+          "8:30",
+          "eight thirty",
+          "20:30"
+        ],
+        "close_answers_json": [
+          "8:13"
+        ]
+      },
+      {
+        "id": 10207,
+        "theme_id": 102,
+        "question_type": "true_false",
+        "question_text": "\"Quarter past three\" means 3:15.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10208,
+        "theme_id": 102,
+        "question_type": "multiple_choice",
+        "question_text": "What is the ordinal form of \"one\"?",
+        "options_json": [
+          "First",
+          "Oneth",
+          "One",
+          "Onest"
+        ],
+        "correct_answer": "First",
+        "accepted_answers_json": [
+          "First",
+          "1st"
+        ],
+        "close_answers_json": [
+          "once"
+        ]
+      },
+      {
+        "id": 10209,
+        "theme_id": 102,
+        "question_type": "fill_blank",
+        "question_text": "The month after April is ___.",
+        "options_json": [],
+        "correct_answer": "May",
+        "accepted_answers_json": [
+          "May"
+        ],
+        "close_answers_json": [
+          "June"
+        ]
+      },
+      {
+        "id": 10210,
+        "theme_id": 102,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the preposition: \"I was born ___ 1998.\"",
+        "options_json": [
+          "in",
+          "on",
+          "at",
+          "to"
+        ],
+        "correct_answer": "in",
+        "accepted_answers_json": [
+          "in"
+        ],
+        "close_answers_json": [
+          "on"
+        ]
+      },
+      {
+        "id": 10211,
+        "theme_id": 102,
+        "question_type": "true_false",
+        "question_text": "\"Midnight\" is 12:00 at night.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10212,
+        "theme_id": 102,
+        "question_type": "fill_blank",
+        "question_text": "The weekend days are Saturday and ___.",
+        "options_json": [],
+        "correct_answer": "Sunday",
+        "accepted_answers_json": [
+          "Sunday"
+        ],
+        "close_answers_json": [
+          "Monday"
+        ]
+      }
+    ],
+    "103": [
+      {
+        "id": 10301,
+        "theme_id": 103,
+        "question_type": "fill_blank",
+        "question_text": "Your mother's brother is your ___.",
+        "options_json": [],
+        "correct_answer": "uncle",
+        "accepted_answers_json": [
+          "uncle"
+        ],
+        "close_answers_json": [
+          "aunt"
+        ]
+      },
+      {
+        "id": 10302,
+        "theme_id": 103,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct possessive: \"This is ___ book.\" (Sarah)",
+        "options_json": [
+          "Sarah's",
+          "Of Sarah",
+          "Sarahs book",
+          "Sarah"
+        ],
+        "correct_answer": "Sarah's",
+        "accepted_answers_json": [
+          "Sarah's"
+        ],
+        "close_answers_json": [
+          "Sarah"
+        ]
+      },
+      {
+        "id": 10303,
+        "theme_id": 103,
+        "question_type": "true_false",
+        "question_text": "\"They have got two children\" means they have two children.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10304,
+        "theme_id": 103,
+        "question_type": "fill_blank",
+        "question_text": "He ___ got a sister. (have / has)",
+        "options_json": [],
+        "correct_answer": "has",
+        "accepted_answers_json": [
+          "has",
+          "haz"
+        ],
+        "close_answers_json": [
+          "have"
+        ]
+      },
+      {
+        "id": 10305,
+        "theme_id": 103,
+        "question_type": "multiple_choice",
+        "question_text": "The daughter of your uncle is your...",
+        "options_json": [
+          "cousin",
+          "sister",
+          "aunt",
+          "niece"
+        ],
+        "correct_answer": "cousin",
+        "accepted_answers_json": [
+          "cousin"
+        ],
+        "close_answers_json": [
+          "sister"
+        ]
+      },
+      {
+        "id": 10306,
+        "theme_id": 103,
+        "question_type": "fill_blank",
+        "question_text": "The plural of 'child' is ___.",
+        "options_json": [],
+        "correct_answer": "children",
+        "accepted_answers_json": [
+          "children",
+          "childrens"
+        ],
+        "close_answers_json": [
+          "childs"
+        ]
+      },
+      {
+        "id": 10307,
+        "theme_id": 103,
+        "question_type": "true_false",
+        "question_text": "\"My parent's car\" (one parent) uses the apostrophe correctly.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10308,
+        "theme_id": 103,
+        "question_type": "multiple_choice",
+        "question_text": "Which sentence is correct?",
+        "options_json": [
+          "She have got a brother",
+          "She has got a brother",
+          "She have a brother",
+          "She got has brother"
+        ],
+        "correct_answer": "She has got a brother",
+        "accepted_answers_json": [
+          "She has got a brother",
+          "She has a brother"
+        ],
+        "close_answers_json": [
+          "she have got"
+        ]
+      },
+      {
+        "id": 10309,
+        "theme_id": 103,
+        "question_type": "fill_blank",
+        "question_text": "Your father's mother is your ___.",
+        "options_json": [],
+        "correct_answer": "grandmother",
+        "accepted_answers_json": [
+          "grandmother",
+          "grandma",
+          "grand mother"
+        ],
+        "close_answers_json": [
+          "aunt"
+        ]
+      },
+      {
+        "id": 10310,
+        "theme_id": 103,
+        "question_type": "multiple_choice",
+        "question_text": "'Husband' is the opposite of...",
+        "options_json": [
+          "wife",
+          "brother",
+          "niece",
+          "son"
+        ],
+        "correct_answer": "wife",
+        "accepted_answers_json": [
+          "wife"
+        ],
+        "close_answers_json": [
+          "sister"
+        ]
+      },
+      {
+        "id": 10311,
+        "theme_id": 103,
+        "question_type": "true_false",
+        "question_text": "We use \"their\" to show possession for a group of people.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10312,
+        "theme_id": 103,
+        "question_type": "fill_blank",
+        "question_text": "Complete: \"I've ___ two brothers and one sister.\"",
+        "options_json": [],
+        "correct_answer": "got",
+        "accepted_answers_json": [
+          "got",
+          "get"
+        ],
+        "close_answers_json": [
+          "have"
+        ]
+      }
+    ],
+    "104": [
+      {
+        "id": 10401,
+        "theme_id": 104,
+        "question_type": "multiple_choice",
+        "question_text": "What is a polite way to order?",
+        "options_json": [
+          "I order a table",
+          "I'd like a sandwich, please",
+          "Give me food now",
+          "I have a menu number"
+        ],
+        "correct_answer": "I'd like a sandwich, please",
+        "accepted_answers_json": [
+          "I'd like a sandwich, please",
+          "A sandwich, please",
+          "Can I have a sandwich, please"
+        ],
+        "close_answers_json": [
+          "sandwich"
+        ]
+      },
+      {
+        "id": 10402,
+        "theme_id": 104,
+        "question_type": "fill_blank",
+        "question_text": "Countable or uncountable? \"There ___ some water on the table.\"",
+        "options_json": [],
+        "correct_answer": "is",
+        "accepted_answers_json": [
+          "is"
+        ],
+        "close_answers_json": [
+          "are"
+        ]
+      },
+      {
+        "id": 10403,
+        "theme_id": 104,
+        "question_type": "true_false",
+        "question_text": "\"How much\" is used with countable plural nouns like \"apples\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "False",
+        "accepted_answers_json": [
+          "False",
+          "f",
+          "no",
+          "incorrect",
+          "wrong",
+          "faux"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10404,
+        "theme_id": 104,
+        "question_type": "multiple_choice",
+        "question_text": "Which one is a drink?",
+        "options_json": [
+          "Orange juice",
+          "Bread",
+          "Cheese",
+          "Rice"
+        ],
+        "correct_answer": "Orange juice",
+        "accepted_answers_json": [
+          "Orange juice",
+          "juice"
+        ],
+        "close_answers_json": [
+          "orange"
+        ]
+      },
+      {
+        "id": 10405,
+        "theme_id": 104,
+        "question_type": "fill_blank",
+        "question_text": "I'd like ___ apple. (a / an)",
+        "options_json": [],
+        "correct_answer": "an",
+        "accepted_answers_json": [
+          "an",
+          "a n"
+        ],
+        "close_answers_json": [
+          "a"
+        ]
+      },
+      {
+        "id": 10406,
+        "theme_id": 104,
+        "question_type": "multiple_choice",
+        "question_text": "\"Could I have the bill, please?\" means...",
+        "options_json": [
+          "Ask for the menu",
+          "Ask to pay",
+          "Order dessert",
+          "Reserve a table"
+        ],
+        "correct_answer": "Ask to pay",
+        "accepted_answers_json": [
+          "Ask to pay",
+          "The check, please",
+          "Ask for the bill",
+          "To pay"
+        ],
+        "close_answers_json": [
+          "menu"
+        ]
+      },
+      {
+        "id": 10407,
+        "theme_id": 104,
+        "question_type": "true_false",
+        "question_text": "British 'chips' are called 'fries' in American English.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10408,
+        "theme_id": 104,
+        "question_type": "fill_blank",
+        "question_text": "There isn't ___ milk in the fridge. (some / any)",
+        "options_json": [],
+        "correct_answer": "any",
+        "accepted_answers_json": [
+          "any"
+        ],
+        "close_answers_json": [
+          "some"
+        ]
+      },
+      {
+        "id": 10409,
+        "theme_id": 104,
+        "question_type": "multiple_choice",
+        "question_text": "Which word means a meal in the middle of the day?",
+        "options_json": [
+          "Lunch",
+          "Breakfast",
+          "Dinner",
+          "Snack"
+        ],
+        "correct_answer": "Lunch",
+        "accepted_answers_json": [
+          "Lunch"
+        ],
+        "close_answers_json": [
+          "dinner"
+        ]
+      },
+      {
+        "id": 10410,
+        "theme_id": 104,
+        "question_type": "fill_blank",
+        "question_text": "I don't like coffee. I ___ tea. (prefer / like)",
+        "options_json": [],
+        "correct_answer": "prefer",
+        "accepted_answers_json": [
+          "prefer"
+        ],
+        "close_answers_json": [
+          "like"
+        ]
+      },
+      {
+        "id": 10411,
+        "theme_id": 104,
+        "question_type": "true_false",
+        "question_text": "\"Spicy\" food contains strong spices or chili.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10412,
+        "theme_id": 104,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the polite request:",
+        "options_json": [
+          "Give me water",
+          "Can I have some water, please?",
+          "Water now",
+          "I want water"
+        ],
+        "correct_answer": "Can I have some water, please?",
+        "accepted_answers_json": [
+          "Can I have some water, please?",
+          "Can I have water, please",
+          "Could I have some water"
+        ],
+        "close_answers_json": [
+          "some water"
+        ]
+      }
+    ],
+    "105": [
+      {
+        "id": 10501,
+        "theme_id": 105,
+        "question_type": "fill_blank",
+        "question_text": "She ___ up at 7 AM every day. (wake)",
+        "options_json": [],
+        "correct_answer": "wakes",
+        "accepted_answers_json": [
+          "wakes",
+          "wake"
+        ],
+        "close_answers_json": [
+          "waking"
+        ]
+      },
+      {
+        "id": 10502,
+        "theme_id": 105,
+        "question_type": "multiple_choice",
+        "question_text": "Which frequency adverb means 100%?",
+        "options_json": [
+          "Always",
+          "Sometimes",
+          "Never",
+          "Rarely"
+        ],
+        "correct_answer": "Always",
+        "accepted_answers_json": [
+          "Always"
+        ],
+        "close_answers_json": [
+          "often"
+        ]
+      },
+      {
+        "id": 10503,
+        "theme_id": 105,
+        "question_type": "true_false",
+        "question_text": "In the Present Simple, third-person singular verbs usually end in -s.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10504,
+        "theme_id": 105,
+        "question_type": "fill_blank",
+        "question_text": "He doesn't ___ coffee. (drink)",
+        "options_json": [],
+        "correct_answer": "drink",
+        "accepted_answers_json": [
+          "drink"
+        ],
+        "close_answers_json": [
+          "drinks"
+        ]
+      },
+      {
+        "id": 10505,
+        "theme_id": 105,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct question: \"___ you go to school?\"",
+        "options_json": [
+          "Do",
+          "Does",
+          "Are",
+          "Is"
+        ],
+        "correct_answer": "Do",
+        "accepted_answers_json": [
+          "Do"
+        ],
+        "close_answers_json": [
+          "does"
+        ]
+      },
+      {
+        "id": 10506,
+        "theme_id": 105,
+        "question_type": "fill_blank",
+        "question_text": "I ___ to work by bus. (go)",
+        "options_json": [],
+        "correct_answer": "go",
+        "accepted_answers_json": [
+          "go"
+        ],
+        "close_answers_json": [
+          "goes"
+        ]
+      },
+      {
+        "id": 10507,
+        "theme_id": 105,
+        "question_type": "true_false",
+        "question_text": "\"I am go to school every day\" is grammatically correct.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "False",
+        "accepted_answers_json": [
+          "False",
+          "f",
+          "no",
+          "incorrect",
+          "wrong",
+          "faux"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10508,
+        "theme_id": 105,
+        "question_type": "multiple_choice",
+        "question_text": "What does \"occasionally\" mean?",
+        "options_json": [
+          "Very often",
+          "Sometimes",
+          "Never",
+          "Always"
+        ],
+        "correct_answer": "Sometimes",
+        "accepted_answers_json": [
+          "Sometimes",
+          "from time to time",
+          "occasionally"
+        ],
+        "close_answers_json": [
+          "often"
+        ]
+      },
+      {
+        "id": 10509,
+        "theme_id": 105,
+        "question_type": "fill_blank",
+        "question_text": "My brother ___ his homework after dinner. (do)",
+        "options_json": [],
+        "correct_answer": "does",
+        "accepted_answers_json": [
+          "does",
+          "dos"
+        ],
+        "close_answers_json": [
+          "do"
+        ]
+      },
+      {
+        "id": 10510,
+        "theme_id": 105,
+        "question_type": "multiple_choice",
+        "question_text": "Which sentence uses the Present Simple correctly?",
+        "options_json": [
+          "He likes cats",
+          "He like cats",
+          "He is like cats",
+          "He liking cats"
+        ],
+        "correct_answer": "He likes cats",
+        "accepted_answers_json": [
+          "He likes cats"
+        ],
+        "close_answers_json": [
+          "he like cats"
+        ]
+      },
+      {
+        "id": 10511,
+        "theme_id": 105,
+        "question_type": "true_false",
+        "question_text": "We use the Present Simple for habits and routines.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10512,
+        "theme_id": 105,
+        "question_type": "fill_blank",
+        "question_text": "They ___ TV in the evening. (watch)",
+        "options_json": [],
+        "correct_answer": "watch",
+        "accepted_answers_json": [
+          "watch"
+        ],
+        "close_answers_json": [
+          "watches"
+        ]
+      }
+    ],
+    "106": [
+      {
+        "id": 10601,
+        "theme_id": 106,
+        "question_type": "multiple_choice",
+        "question_text": "What is the Past Simple of the verb \"TO GO\"?",
+        "options_json": [
+          "went",
+          "saw",
+          "ate",
+          "took"
+        ],
+        "correct_answer": "went",
+        "accepted_answers_json": [
+          "went"
+        ],
+        "close_answers_json": [
+          "gone"
+        ]
+      },
+      {
+        "id": 10602,
+        "theme_id": 106,
+        "question_type": "fill_blank",
+        "question_text": "Complete with the Past Participle: \"Have you ever _______?\" (go)",
+        "options_json": [],
+        "correct_answer": "gone",
+        "accepted_answers_json": [
+          "gone"
+        ],
+        "close_answers_json": [
+          "went"
+        ]
+      },
+      {
+        "id": 10603,
+        "theme_id": 106,
+        "question_type": "true_false",
+        "question_text": "The Past Simple of \"go\" is \"went\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10604,
+        "theme_id": 106,
+        "question_type": "multiple_choice",
+        "question_text": "What is the Past Simple of the verb \"TO SEE\"?",
+        "options_json": [
+          "saw",
+          "went",
+          "ate",
+          "took"
+        ],
+        "correct_answer": "saw",
+        "accepted_answers_json": [
+          "saw"
+        ],
+        "close_answers_json": [
+          "seen"
+        ]
+      },
+      {
+        "id": 10605,
+        "theme_id": 106,
+        "question_type": "fill_blank",
+        "question_text": "Complete with the Past Participle: \"Have you ever _______?\" (see)",
+        "options_json": [],
+        "correct_answer": "seen",
+        "accepted_answers_json": [
+          "seen"
+        ],
+        "close_answers_json": [
+          "saw"
+        ]
+      },
+      {
+        "id": 10606,
+        "theme_id": 106,
+        "question_type": "true_false",
+        "question_text": "The Past Simple of \"see\" is \"saw\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10607,
+        "theme_id": 106,
+        "question_type": "multiple_choice",
+        "question_text": "What is the Past Simple of the verb \"TO EAT\"?",
+        "options_json": [
+          "ate",
+          "went",
+          "saw",
+          "took"
+        ],
+        "correct_answer": "ate",
+        "accepted_answers_json": [
+          "ate"
+        ],
+        "close_answers_json": [
+          "eaten"
+        ]
+      },
+      {
+        "id": 10608,
+        "theme_id": 106,
+        "question_type": "fill_blank",
+        "question_text": "Complete with the Past Participle: \"Have you ever _______?\" (eat)",
+        "options_json": [],
+        "correct_answer": "eaten",
+        "accepted_answers_json": [
+          "eaten"
+        ],
+        "close_answers_json": [
+          "ate"
+        ]
+      },
+      {
+        "id": 10609,
+        "theme_id": 106,
+        "question_type": "true_false",
+        "question_text": "The Past Simple of \"eat\" is \"ate\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10610,
+        "theme_id": 106,
+        "question_type": "multiple_choice",
+        "question_text": "What is the Past Simple of the verb \"TO TAKE\"?",
+        "options_json": [
+          "took",
+          "went",
+          "saw",
+          "ate"
+        ],
+        "correct_answer": "took",
+        "accepted_answers_json": [
+          "took"
+        ],
+        "close_answers_json": [
+          "taken"
+        ]
+      },
+      {
+        "id": 10611,
+        "theme_id": 106,
+        "question_type": "fill_blank",
+        "question_text": "Complete with the Past Participle: \"Have you ever _______?\" (take)",
+        "options_json": [],
+        "correct_answer": "taken",
+        "accepted_answers_json": [
+          "taken"
+        ],
+        "close_answers_json": [
+          "took"
+        ]
+      },
+      {
+        "id": 10612,
+        "theme_id": 106,
+        "question_type": "true_false",
+        "question_text": "The Past Simple of \"take\" is \"took\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      }
+    ],
+    "107": [
+      {
+        "id": 10701,
+        "theme_id": 107,
+        "question_type": "fill_blank",
+        "question_text": "There ___ a book on the table yesterday. (singular)",
+        "options_json": [],
+        "correct_answer": "was",
+        "accepted_answers_json": [
+          "was"
+        ],
+        "close_answers_json": [
+          "were"
+        ]
+      },
+      {
+        "id": 10702,
+        "theme_id": 107,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: \"There ___ two cats in the garden last night.\"",
+        "options_json": [
+          "was",
+          "were",
+          "is",
+          "are"
+        ],
+        "correct_answer": "were",
+        "accepted_answers_json": [
+          "were"
+        ],
+        "close_answers_json": [
+          "was"
+        ]
+      },
+      {
+        "id": 10703,
+        "theme_id": 107,
+        "question_type": "true_false",
+        "question_text": "\"There was\" is used with singular nouns in the past.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10704,
+        "theme_id": 107,
+        "question_type": "fill_blank",
+        "question_text": "Where is the cat? It's ___ the table. (under)",
+        "options_json": [],
+        "correct_answer": "under",
+        "accepted_answers_json": [
+          "under",
+          "below"
+        ],
+        "close_answers_json": [
+          "on"
+        ]
+      },
+      {
+        "id": 10705,
+        "theme_id": 107,
+        "question_type": "multiple_choice",
+        "question_text": "Which preposition describes something on top of a surface?",
+        "options_json": [
+          "Under",
+          "On",
+          "In",
+          "Behind"
+        ],
+        "correct_answer": "On",
+        "accepted_answers_json": [
+          "On",
+          "on top of"
+        ],
+        "close_answers_json": [
+          "in"
+        ]
+      },
+      {
+        "id": 10706,
+        "theme_id": 107,
+        "question_type": "fill_blank",
+        "question_text": "The bank is ___ the post office and the bakery. (between)",
+        "options_json": [],
+        "correct_answer": "between",
+        "accepted_answers_json": [
+          "between"
+        ],
+        "close_answers_json": [
+          "next"
+        ]
+      },
+      {
+        "id": 10707,
+        "theme_id": 107,
+        "question_type": "true_false",
+        "question_text": "\"Next to\" and \"beside\" have the same meaning.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10708,
+        "theme_id": 107,
+        "question_type": "multiple_choice",
+        "question_text": "How do you ask about a place?",
+        "options_json": [
+          "Where is the station?",
+          "What is station?",
+          "Who is station?",
+          "When is station?"
+        ],
+        "correct_answer": "Where is the station?",
+        "accepted_answers_json": [
+          "Where is the station?",
+          "Wheres the station",
+          "Where is the train station"
+        ],
+        "close_answers_json": [
+          "what is the station"
+        ]
+      },
+      {
+        "id": 10709,
+        "theme_id": 107,
+        "question_type": "fill_blank",
+        "question_text": "There ___ any milk in the fridge yesterday. (negative, singular)",
+        "options_json": [],
+        "correct_answer": "wasn't",
+        "accepted_answers_json": [
+          "wasn't",
+          "was not",
+          "wasn t"
+        ],
+        "close_answers_json": [
+          "was"
+        ]
+      },
+      {
+        "id": 10710,
+        "theme_id": 107,
+        "question_type": "multiple_choice",
+        "question_text": "The opposite of 'in front of' is...",
+        "options_json": [
+          "Behind",
+          "Next to",
+          "Under",
+          "Inside"
+        ],
+        "correct_answer": "Behind",
+        "accepted_answers_json": [
+          "Behind"
+        ],
+        "close_answers_json": [
+          "in"
+        ]
+      },
+      {
+        "id": 10711,
+        "theme_id": 107,
+        "question_type": "true_false",
+        "question_text": "We use \"there were\" for plural nouns in the past.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10712,
+        "theme_id": 107,
+        "question_type": "fill_blank",
+        "question_text": "Turn ___ at the traffic lights. (right)",
+        "options_json": [],
+        "correct_answer": "right",
+        "accepted_answers_json": [
+          "right"
+        ],
+        "close_answers_json": [
+          "left"
+        ]
+      }
+    ],
+    "108": [
+      {
+        "id": 10801,
+        "theme_id": 108,
+        "question_type": "multiple_choice",
+        "question_text": "The comparative of 'big' is...",
+        "options_json": [
+          "Bigger",
+          "More big",
+          "Bigest",
+          "Bigger than"
+        ],
+        "correct_answer": "Bigger",
+        "accepted_answers_json": [
+          "Bigger"
+        ],
+        "close_answers_json": [
+          "bigest"
+        ]
+      },
+      {
+        "id": 10802,
+        "theme_id": 108,
+        "question_type": "fill_blank",
+        "question_text": "This book is ___ than that one. (interesting)",
+        "options_json": [],
+        "correct_answer": "more interesting",
+        "accepted_answers_json": [
+          "more interesting"
+        ],
+        "close_answers_json": [
+          "interestinger"
+        ]
+      },
+      {
+        "id": 10803,
+        "theme_id": 108,
+        "question_type": "true_false",
+        "question_text": "For short adjectives we usually add -er to make the comparative.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10804,
+        "theme_id": 108,
+        "question_type": "multiple_choice",
+        "question_text": "The superlative of 'good' is...",
+        "options_json": [
+          "Goodest",
+          "Best",
+          "More good",
+          "Most good"
+        ],
+        "correct_answer": "Best",
+        "accepted_answers_json": [
+          "Best",
+          "the best"
+        ],
+        "close_answers_json": [
+          "goodest"
+        ]
+      },
+      {
+        "id": 10805,
+        "theme_id": 108,
+        "question_type": "fill_blank",
+        "question_text": "She is the ___ girl in the class. (tall)",
+        "options_json": [],
+        "correct_answer": "tallest",
+        "accepted_answers_json": [
+          "tallest",
+          "the tallest"
+        ],
+        "close_answers_json": [
+          "taller"
+        ]
+      },
+      {
+        "id": 10806,
+        "theme_id": 108,
+        "question_type": "multiple_choice",
+        "question_text": "Which sentence is correct?",
+        "options_json": [
+          "He is more taller than me",
+          "He is taller than me",
+          "He is tall than me",
+          "He is the taller than me"
+        ],
+        "correct_answer": "He is taller than me",
+        "accepted_answers_json": [
+          "He is taller than me",
+          "Hes taller than me"
+        ],
+        "close_answers_json": [
+          "he is more taller",
+          "he is taller then me"
+        ]
+      },
+      {
+        "id": 10807,
+        "theme_id": 108,
+        "question_type": "true_false",
+        "question_text": "\"As fast as\" is used to say two things are equal.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10808,
+        "theme_id": 108,
+        "question_type": "fill_blank",
+        "question_text": "This test is not as ___ as the last one. (difficult)",
+        "options_json": [],
+        "correct_answer": "difficult",
+        "accepted_answers_json": [
+          "difficult"
+        ],
+        "close_answers_json": [
+          "more difficult"
+        ]
+      },
+      {
+        "id": 10809,
+        "theme_id": 108,
+        "question_type": "multiple_choice",
+        "question_text": "The comparative of 'bad' is...",
+        "options_json": [
+          "Badder",
+          "Worse",
+          "Worst",
+          "More bad"
+        ],
+        "correct_answer": "Worse",
+        "accepted_answers_json": [
+          "Worse"
+        ],
+        "close_answers_json": [
+          "worst"
+        ]
+      },
+      {
+        "id": 10810,
+        "theme_id": 108,
+        "question_type": "fill_blank",
+        "question_text": "The ___ mountain in the world is Everest. (high)",
+        "options_json": [],
+        "correct_answer": "highest",
+        "accepted_answers_json": [
+          "highest",
+          "the highest"
+        ],
+        "close_answers_json": [
+          "higher"
+        ]
+      },
+      {
+        "id": 10811,
+        "theme_id": 108,
+        "question_type": "true_false",
+        "question_text": "We use \"than\" after comparative adjectives.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10812,
+        "theme_id": 108,
+        "question_type": "multiple_choice",
+        "question_text": "Which is the correct superlative?",
+        "options_json": [
+          "Most beautiful",
+          "The most beautiful",
+          "The beautifulest",
+          "More beautiful"
+        ],
+        "correct_answer": "The most beautiful",
+        "accepted_answers_json": [
+          "The most beautiful",
+          "most beautiful"
+        ],
+        "close_answers_json": [
+          "beautifulest"
+        ]
+      }
+    ],
+    "109": [
+      {
+        "id": 10901,
+        "theme_id": 109,
+        "question_type": "multiple_choice",
+        "question_text": "Which modal shows ability?",
+        "options_json": [
+          "Can",
+          "Must",
+          "Should",
+          "May"
+        ],
+        "correct_answer": "Can",
+        "accepted_answers_json": [
+          "Can",
+          "could"
+        ],
+        "close_answers_json": [
+          "must"
+        ]
+      },
+      {
+        "id": 10902,
+        "theme_id": 109,
+        "question_type": "fill_blank",
+        "question_text": "You ___ not smoke here. It's forbidden. (must / can)",
+        "options_json": [],
+        "correct_answer": "must",
+        "accepted_answers_json": [
+          "must",
+          "mustnt",
+          "must not"
+        ],
+        "close_answers_json": [
+          "can"
+        ]
+      },
+      {
+        "id": 10903,
+        "theme_id": 109,
+        "question_type": "true_false",
+        "question_text": "After modal verbs we use the bare infinitive (go, not to go).",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10904,
+        "theme_id": 109,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the polite request:",
+        "options_json": [
+          "Give me the salt",
+          "Could you pass the salt?",
+          "You must pass the salt",
+          "Pass me"
+        ],
+        "correct_answer": "Could you pass the salt?",
+        "accepted_answers_json": [
+          "Could you pass the salt?",
+          "Can you pass the salt",
+          "Could you pass me the salt"
+        ],
+        "close_answers_json": [
+          "pass the salt"
+        ]
+      },
+      {
+        "id": 10905,
+        "theme_id": 109,
+        "question_type": "fill_blank",
+        "question_text": "He ___ swim when he was five. (ability in the past)",
+        "options_json": [],
+        "correct_answer": "could",
+        "accepted_answers_json": [
+          "could"
+        ],
+        "close_answers_json": [
+          "can"
+        ]
+      },
+      {
+        "id": 10906,
+        "theme_id": 109,
+        "question_type": "multiple_choice",
+        "question_text": "Which modal expresses obligation?",
+        "options_json": [
+          "Have to",
+          "Might",
+          "May",
+          "Could"
+        ],
+        "correct_answer": "Have to",
+        "accepted_answers_json": [
+          "Have to",
+          "must"
+        ],
+        "close_answers_json": [
+          "should"
+        ]
+      },
+      {
+        "id": 10907,
+        "theme_id": 109,
+        "question_type": "true_false",
+        "question_text": "\"I must to go\" is grammatically correct.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "False",
+        "accepted_answers_json": [
+          "False",
+          "f",
+          "no",
+          "incorrect",
+          "wrong",
+          "faux"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10908,
+        "theme_id": 109,
+        "question_type": "fill_blank",
+        "question_text": "You ___ see a doctor. It's a good idea. (advice)",
+        "options_json": [],
+        "correct_answer": "should",
+        "accepted_answers_json": [
+          "should",
+          "ought to"
+        ],
+        "close_answers_json": [
+          "must"
+        ]
+      },
+      {
+        "id": 10909,
+        "theme_id": 109,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: \"It ___ be Tom at the door — he is in London.\"",
+        "options_json": [
+          "can't",
+          "must",
+          "should",
+          "will"
+        ],
+        "correct_answer": "can't",
+        "accepted_answers_json": [
+          "can't",
+          "cannot",
+          "can not"
+        ],
+        "close_answers_json": [
+          "must"
+        ]
+      },
+      {
+        "id": 10910,
+        "theme_id": 109,
+        "question_type": "fill_blank",
+        "question_text": "We ___ wear a uniform at school. It's obligatory. (have / has)",
+        "options_json": [],
+        "correct_answer": "have",
+        "accepted_answers_json": [
+          "have",
+          "have to"
+        ],
+        "close_answers_json": [
+          "has"
+        ]
+      },
+      {
+        "id": 10911,
+        "theme_id": 109,
+        "question_type": "true_false",
+        "question_text": "\"May I come in?\" is a formal way to ask permission.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 10912,
+        "theme_id": 109,
+        "question_type": "multiple_choice",
+        "question_text": "Which modal is used for possibilities?",
+        "options_json": [
+          "Might",
+          "Mustnt",
+          "Would rather",
+          "Had better"
+        ],
+        "correct_answer": "Might",
+        "accepted_answers_json": [
+          "Might",
+          "may",
+          "could"
+        ],
+        "close_answers_json": [
+          "must"
+        ]
+      }
+    ],
+    "110": [
+      {
+        "id": 11001,
+        "theme_id": 110,
+        "question_type": "multiple_choice",
+        "question_text": "How do you ask the price?",
+        "options_json": [
+          "How much is this?",
+          "How many is this?",
+          "What time is this?",
+          "Where is this?"
+        ],
+        "correct_answer": "How much is this?",
+        "accepted_answers_json": [
+          "How much is this?",
+          "How much does it cost",
+          "How much is it"
+        ],
+        "close_answers_json": [
+          "how much"
+        ]
+      },
+      {
+        "id": 11002,
+        "theme_id": 110,
+        "question_type": "fill_blank",
+        "question_text": "Can I ___ this jacket on? (try)",
+        "options_json": [],
+        "correct_answer": "try",
+        "accepted_answers_json": [
+          "try",
+          "try it"
+        ],
+        "close_answers_json": [
+          "take"
+        ]
+      },
+      {
+        "id": 11003,
+        "theme_id": 110,
+        "question_type": "true_false",
+        "question_text": "\"How much\" is used with uncountable nouns like \"money\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11004,
+        "theme_id": 110,
+        "question_type": "multiple_choice",
+        "question_text": "The place where you pay is the...",
+        "options_json": [
+          "Counter / checkout",
+          "Shelf",
+          "Fitting room",
+          "Window"
+        ],
+        "correct_answer": "Counter / checkout",
+        "accepted_answers_json": [
+          "Counter / checkout",
+          "checkout",
+          "counter",
+          "till"
+        ],
+        "close_answers_json": [
+          "shelf"
+        ]
+      },
+      {
+        "id": 11005,
+        "theme_id": 110,
+        "question_type": "fill_blank",
+        "question_text": "It's too expensive. Can you give me a ___?",
+        "options_json": [],
+        "correct_answer": "discount",
+        "accepted_answers_json": [
+          "discount",
+          "reduce the price",
+          "cheaper"
+        ],
+        "close_answers_json": [
+          "receipt"
+        ]
+      },
+      {
+        "id": 11006,
+        "theme_id": 110,
+        "question_type": "multiple_choice",
+        "question_text": "Which is a clothing item?",
+        "options_json": [
+          "Sweater",
+          "Receipt",
+          "Basket",
+          "Price tag"
+        ],
+        "correct_answer": "Sweater",
+        "accepted_answers_json": [
+          "Sweater",
+          "jumper"
+        ],
+        "close_answers_json": [
+          "basket"
+        ]
+      },
+      {
+        "id": 11007,
+        "theme_id": 110,
+        "question_type": "true_false",
+        "question_text": "If clothes \"fit\", they are the right size.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11008,
+        "theme_id": 110,
+        "question_type": "fill_blank",
+        "question_text": "I'd like to pay by ___ card. (credit)",
+        "options_json": [],
+        "correct_answer": "credit",
+        "accepted_answers_json": [
+          "credit",
+          "debit",
+          "card"
+        ],
+        "close_answers_json": [
+          "cash"
+        ]
+      },
+      {
+        "id": 11009,
+        "theme_id": 110,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct plural: 'two ___'",
+        "options_json": [
+          "Shoes",
+          "Shoeses",
+          "Shoe's",
+          "Shoez"
+        ],
+        "correct_answer": "Shoes",
+        "accepted_answers_json": [
+          "Shoes",
+          "pairs of shoes"
+        ],
+        "close_answers_json": [
+          "shoe"
+        ]
+      },
+      {
+        "id": 11010,
+        "theme_id": 110,
+        "question_type": "fill_blank",
+        "question_text": "Do you have this in a bigger ___? (size)",
+        "options_json": [],
+        "correct_answer": "size",
+        "accepted_answers_json": [
+          "size"
+        ],
+        "close_answers_json": [
+          "colour"
+        ]
+      },
+      {
+        "id": 11011,
+        "theme_id": 110,
+        "question_type": "true_false",
+        "question_text": "A \"receipt\" proves that you paid for something.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11012,
+        "theme_id": 110,
+        "question_type": "multiple_choice",
+        "question_text": "A polite question from a shop assistant:",
+        "options_json": [
+          "What do you want?",
+          "Can I help you?",
+          "Buy something.",
+          "Hurry up."
+        ],
+        "correct_answer": "Can I help you?",
+        "accepted_answers_json": [
+          "Can I help you?",
+          "How can I help you",
+          "Can I help you with anything"
+        ],
+        "close_answers_json": [
+          "help"
+        ]
+      }
+    ],
+    "111": [
+      {
+        "id": 11101,
+        "theme_id": 111,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct form: \"I ___ in this city for three years.\"",
+        "options_json": [
+          "have lived",
+          "live",
+          "am living",
+          "lived"
+        ],
+        "correct_answer": "have lived",
+        "accepted_answers_json": [
+          "have lived",
+          "have been living"
+        ],
+        "close_answers_json": [
+          "lived"
+        ]
+      },
+      {
+        "id": 11102,
+        "theme_id": 111,
+        "question_type": "fill_blank",
+        "question_text": "She has been learning English ___ 2020. (for / since)",
+        "options_json": [],
+        "correct_answer": "since",
+        "accepted_answers_json": [
+          "since"
+        ],
+        "close_answers_json": [
+          "for"
+        ]
+      },
+      {
+        "id": 11103,
+        "theme_id": 111,
+        "question_type": "true_false",
+        "question_text": "We use the Present Perfect for experiences when the exact time is not important.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11104,
+        "theme_id": 111,
+        "question_type": "fill_blank",
+        "question_text": "Have you ___ been to Japan? (ever / never)",
+        "options_json": [],
+        "correct_answer": "ever",
+        "accepted_answers_json": [
+          "ever"
+        ],
+        "close_answers_json": [
+          "never"
+        ]
+      },
+      {
+        "id": 11105,
+        "theme_id": 111,
+        "question_type": "multiple_choice",
+        "question_text": "Which sentence is correct?",
+        "options_json": [
+          "I have seen him yesterday",
+          "I saw him yesterday",
+          "I have saw him",
+          "I have see him"
+        ],
+        "correct_answer": "I saw him yesterday",
+        "accepted_answers_json": [
+          "I saw him yesterday",
+          "Yesterday I saw him"
+        ],
+        "close_answers_json": [
+          "i have seen him yesterday"
+        ]
+      },
+      {
+        "id": 11106,
+        "theme_id": 111,
+        "question_type": "fill_blank",
+        "question_text": "We have waited ___ two hours! (for / since)",
+        "options_json": [],
+        "correct_answer": "for",
+        "accepted_answers_json": [
+          "for"
+        ],
+        "close_answers_json": [
+          "since"
+        ]
+      },
+      {
+        "id": 11107,
+        "theme_id": 111,
+        "question_type": "multiple_choice",
+        "question_text": "\"Already\" usually means...",
+        "options_json": [
+          "Before now / sooner than expected",
+          "Not yet",
+          "Never",
+          "Tomorrow"
+        ],
+        "correct_answer": "Before now / sooner than expected",
+        "accepted_answers_json": [
+          "Before now / sooner than expected",
+          "before now",
+          "sooner than expected"
+        ],
+        "close_answers_json": [
+          "not yet"
+        ]
+      },
+      {
+        "id": 11108,
+        "theme_id": 111,
+        "question_type": "true_false",
+        "question_text": "\"I haven't finished my homework yet\" uses \"yet\" correctly in a negative sentence.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11109,
+        "theme_id": 111,
+        "question_type": "fill_blank",
+        "question_text": "He has ___ left the office. (already / yet)",
+        "options_json": [],
+        "correct_answer": "already",
+        "accepted_answers_json": [
+          "already"
+        ],
+        "close_answers_json": [
+          "yet"
+        ]
+      },
+      {
+        "id": 11110,
+        "theme_id": 111,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the Past Participle of 'write':",
+        "options_json": [
+          "Wrote",
+          "Written",
+          "Writed",
+          "Writing"
+        ],
+        "correct_answer": "Written",
+        "accepted_answers_json": [
+          "Written"
+        ],
+        "close_answers_json": [
+          "wrote"
+        ]
+      },
+      {
+        "id": 11111,
+        "theme_id": 111,
+        "question_type": "true_false",
+        "question_text": "\"Have you ever tried sushi?\" asks about life experience.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11112,
+        "theme_id": 111,
+        "question_type": "fill_blank",
+        "question_text": "They have ___ to London twice. (be)",
+        "options_json": [],
+        "correct_answer": "been",
+        "accepted_answers_json": [
+          "been"
+        ],
+        "close_answers_json": [
+          "went"
+        ]
+      }
+    ],
+    "112": [
+      {
+        "id": 11201,
+        "theme_id": 112,
+        "question_type": "multiple_choice",
+        "question_text": "Which form describes a spontaneous decision?",
+        "options_json": [
+          "Will",
+          "Going to",
+          "Present Continuous",
+          "Past Simple"
+        ],
+        "correct_answer": "Will",
+        "accepted_answers_json": [
+          "Will",
+          "ll"
+        ],
+        "close_answers_json": [
+          "going to"
+        ]
+      },
+      {
+        "id": 11202,
+        "theme_id": 112,
+        "question_type": "fill_blank",
+        "question_text": "Look at those clouds! It ___ rain soon. (going to)",
+        "options_json": [],
+        "correct_answer": "is going to",
+        "accepted_answers_json": [
+          "is going to",
+          "gonna",
+          "its going to"
+        ],
+        "close_answers_json": [
+          "will"
+        ]
+      },
+      {
+        "id": 11203,
+        "theme_id": 112,
+        "question_type": "true_false",
+        "question_text": "\"I'm meeting Tom at 6\" can describe a fixed future arrangement.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11204,
+        "theme_id": 112,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: \"I think it ___ be cold tomorrow.\"",
+        "options_json": [
+          "will",
+          "is going to",
+          "was",
+          "has"
+        ],
+        "correct_answer": "will",
+        "accepted_answers_json": [
+          "will",
+          "probably will"
+        ],
+        "close_answers_json": [
+          "going to"
+        ]
+      },
+      {
+        "id": 11205,
+        "theme_id": 112,
+        "question_type": "fill_blank",
+        "question_text": "We ___ fly to Rome next Monday. We bought the tickets. (arrangement)",
+        "options_json": [],
+        "correct_answer": "are flying",
+        "accepted_answers_json": [
+          "are flying",
+          "we are flying"
+        ],
+        "close_answers_json": [
+          "will fly"
+        ]
+      },
+      {
+        "id": 11206,
+        "theme_id": 112,
+        "question_type": "multiple_choice",
+        "question_text": "Which sentence expresses a plan you decided before speaking?",
+        "options_json": [
+          "I'm going to visit my aunt",
+          "I'll visit my aunt",
+          "I visit my aunt",
+          "I visited my aunt"
+        ],
+        "correct_answer": "I'm going to visit my aunt",
+        "accepted_answers_json": [
+          "I'm going to visit my aunt",
+          "I am going to visit my aunt"
+        ],
+        "close_answers_json": [
+          "ill visit"
+        ]
+      },
+      {
+        "id": 11207,
+        "theme_id": 112,
+        "question_type": "true_false",
+        "question_text": "\"Will\" is used for predictions with words like \"I think\" and \"probably\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11208,
+        "theme_id": 112,
+        "question_type": "fill_blank",
+        "question_text": "Don't worry, I ___ help you. (spontaneous)",
+        "options_json": [],
+        "correct_answer": "will",
+        "accepted_answers_json": [
+          "will",
+          "I will",
+          "ill"
+        ],
+        "close_answers_json": [
+          "am going to"
+        ]
+      },
+      {
+        "id": 11209,
+        "theme_id": 112,
+        "question_type": "multiple_choice",
+        "question_text": "Which expression usually goes with a fixed arrangement?",
+        "options_json": [
+          "Tonight at eight",
+          "Yesterday",
+          "Always",
+          "Since 2010"
+        ],
+        "correct_answer": "Tonight at eight",
+        "accepted_answers_json": [
+          "Tonight at eight",
+          "tonight",
+          "this evening at eight"
+        ],
+        "close_answers_json": [
+          "always"
+        ]
+      },
+      {
+        "id": 11210,
+        "theme_id": 112,
+        "question_type": "fill_blank",
+        "question_text": "She ___ start her new job next week. (already decided)",
+        "options_json": [],
+        "correct_answer": "is going to",
+        "accepted_answers_json": [
+          "is going to",
+          "will"
+        ],
+        "close_answers_json": [
+          "was going to"
+        ]
+      },
+      {
+        "id": 11211,
+        "theme_id": 112,
+        "question_type": "true_false",
+        "question_text": "We never use the Present Simple for timetables and schedules.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "False",
+        "accepted_answers_json": [
+          "False",
+          "f",
+          "no",
+          "incorrect",
+          "wrong",
+          "faux"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11212,
+        "theme_id": 112,
+        "question_type": "multiple_choice",
+        "question_text": "The train ___ at 6:00 tomorrow. (timetable)",
+        "options_json": [
+          "leaves",
+          "will leave",
+          "left",
+          "leave"
+        ],
+        "correct_answer": "leaves",
+        "accepted_answers_json": [
+          "leaves",
+          "is leaving"
+        ],
+        "close_answers_json": [
+          "leave"
+        ]
+      }
+    ],
+    "113": [
+      {
+        "id": 11301,
+        "theme_id": 113,
+        "question_type": "fill_blank",
+        "question_text": "Zero conditional: \"If you heat ice, it ___. (melt)\"",
+        "options_json": [],
+        "correct_answer": "melts",
+        "accepted_answers_json": [
+          "melts",
+          "melt"
+        ],
+        "close_answers_json": [
+          "melted"
+        ]
+      },
+      {
+        "id": 11302,
+        "theme_id": 113,
+        "question_type": "multiple_choice",
+        "question_text": "First conditional: \"If it rains tomorrow, we ___ at home.\"",
+        "options_json": [
+          "will stay",
+          "would stay",
+          "stayed",
+          "stay"
+        ],
+        "correct_answer": "will stay",
+        "accepted_answers_json": [
+          "will stay",
+          "we will stay"
+        ],
+        "close_answers_json": [
+          "would stay"
+        ]
+      },
+      {
+        "id": 11303,
+        "theme_id": 113,
+        "question_type": "true_false",
+        "question_text": "In the first conditional, we use \"will\" in the if-clause.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "False",
+        "accepted_answers_json": [
+          "False",
+          "f",
+          "no",
+          "incorrect",
+          "wrong",
+          "faux"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11304,
+        "theme_id": 113,
+        "question_type": "fill_blank",
+        "question_text": "Second conditional: \"If I ___ rich, I would buy an island.\"",
+        "options_json": [],
+        "correct_answer": "were",
+        "accepted_answers_json": [
+          "were",
+          "was"
+        ],
+        "close_answers_json": [
+          "am"
+        ]
+      },
+      {
+        "id": 11305,
+        "theme_id": 113,
+        "question_type": "multiple_choice",
+        "question_text": "Which sentence is a second conditional?",
+        "options_json": [
+          "If I were you, I would apologise",
+          "If I am you, I will apologise",
+          "If I was you, I apologise",
+          "If I will be you, I would"
+        ],
+        "correct_answer": "If I were you, I would apologise",
+        "accepted_answers_json": [
+          "If I were you, I would apologise",
+          "If I was you, I would apologise"
+        ],
+        "close_answers_json": [
+          "if i am you"
+        ]
+      },
+      {
+        "id": 11306,
+        "theme_id": 113,
+        "question_type": "fill_blank",
+        "question_text": "\"Unless\" means ___.",
+        "options_json": [],
+        "correct_answer": "if not",
+        "accepted_answers_json": [
+          "if not"
+        ],
+        "close_answers_json": [
+          "although"
+        ]
+      },
+      {
+        "id": 11307,
+        "theme_id": 113,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: \"If she studied harder, she ___ the exam.\"",
+        "options_json": [
+          "would pass",
+          "will pass",
+          "passes",
+          "passed"
+        ],
+        "correct_answer": "would pass",
+        "accepted_answers_json": [
+          "would pass"
+        ],
+        "close_answers_json": [
+          "will pass"
+        ]
+      },
+      {
+        "id": 11308,
+        "theme_id": 113,
+        "question_type": "true_false",
+        "question_text": "We use the zero conditional for general truths and scientific facts.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11309,
+        "theme_id": 113,
+        "question_type": "fill_blank",
+        "question_text": "Complete: \"If you ___ fire, you get burned.\" (touch)",
+        "options_json": [],
+        "correct_answer": "touch",
+        "accepted_answers_json": [
+          "touch"
+        ],
+        "close_answers_json": [
+          "touched"
+        ]
+      },
+      {
+        "id": 11310,
+        "theme_id": 113,
+        "question_type": "multiple_choice",
+        "question_text": "First conditional structure:",
+        "options_json": [
+          "If + present, will + base",
+          "If + will, will + base",
+          "If + past, would + base",
+          "If + present, present perfect"
+        ],
+        "correct_answer": "If + present, will + base",
+        "accepted_answers_json": [
+          "If + present, will + base"
+        ],
+        "close_answers_json": [
+          "if + past, would"
+        ]
+      },
+      {
+        "id": 11311,
+        "theme_id": 113,
+        "question_type": "true_false",
+        "question_text": "\"If I were you\" is a common way to give advice.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11312,
+        "theme_id": 113,
+        "question_type": "fill_blank",
+        "question_text": "If you heat water to 100°C, it ___. (boil)",
+        "options_json": [],
+        "correct_answer": "boils",
+        "accepted_answers_json": [
+          "boils",
+          "boil"
+        ],
+        "close_answers_json": [
+          "boiled"
+        ]
+      }
+    ],
+    "114": [
+      {
+        "id": 11401,
+        "theme_id": 114,
+        "question_type": "multiple_choice",
+        "question_text": "At the airport you show your ___ at security.",
+        "options_json": [
+          "Boarding pass",
+          "Receipt",
+          "Menu",
+          "Price tag"
+        ],
+        "correct_answer": "Boarding pass",
+        "accepted_answers_json": [
+          "Boarding pass",
+          "passport",
+          "boarding card"
+        ],
+        "close_answers_json": [
+          "receipt"
+        ]
+      },
+      {
+        "id": 11402,
+        "theme_id": 114,
+        "question_type": "fill_blank",
+        "question_text": "We arrived ___ the airport two hours early. (at / in)",
+        "options_json": [],
+        "correct_answer": "at",
+        "accepted_answers_json": [
+          "at"
+        ],
+        "close_answers_json": [
+          "in"
+        ]
+      },
+      {
+        "id": 11403,
+        "theme_id": 114,
+        "question_type": "true_false",
+        "question_text": "\"Check in\" at a hotel means to register on arrival.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11404,
+        "theme_id": 114,
+        "question_type": "multiple_choice",
+        "question_text": "Which phrase asks for directions?",
+        "options_json": [
+          "How much is the hotel?",
+          "Could you tell me the way to the station?",
+          "What time is it?",
+          "Do you like trains?"
+        ],
+        "correct_answer": "Could you tell me the way to the station?",
+        "accepted_answers_json": [
+          "Could you tell me the way to the station?",
+          "Where is the station",
+          "How do I get to the station"
+        ],
+        "close_answers_json": [
+          "what time"
+        ]
+      },
+      {
+        "id": 11405,
+        "theme_id": 114,
+        "question_type": "fill_blank",
+        "question_text": "Go ___ ahead for 200 metres. (straight)",
+        "options_json": [],
+        "correct_answer": "straight",
+        "accepted_answers_json": [
+          "straight"
+        ],
+        "close_answers_json": [
+          "left"
+        ]
+      },
+      {
+        "id": 11406,
+        "theme_id": 114,
+        "question_type": "multiple_choice",
+        "question_text": "A simple place to stay for a short trip is a...",
+        "options_json": [
+          "Hostel",
+          "Station",
+          "Museum",
+          "Bank"
+        ],
+        "correct_answer": "Hostel",
+        "accepted_answers_json": [
+          "Hostel",
+          "hotel"
+        ],
+        "close_answers_json": [
+          "station"
+        ]
+      },
+      {
+        "id": 11407,
+        "theme_id": 114,
+        "question_type": "true_false",
+        "question_text": "\"Luggage\" means the bags you travel with.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11408,
+        "theme_id": 114,
+        "question_type": "fill_blank",
+        "question_text": "The flight was delayed ___ two hours. (for / since)",
+        "options_json": [],
+        "correct_answer": "for",
+        "accepted_answers_json": [
+          "for"
+        ],
+        "close_answers_json": [
+          "since"
+        ]
+      },
+      {
+        "id": 11409,
+        "theme_id": 114,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: \"I'd like to ___ a room for two nights.\"",
+        "options_json": [
+          "book",
+          "buy",
+          "make",
+          "do"
+        ],
+        "correct_answer": "book",
+        "accepted_answers_json": [
+          "book",
+          "reserve"
+        ],
+        "close_answers_json": [
+          "buy"
+        ]
+      },
+      {
+        "id": 11410,
+        "theme_id": 114,
+        "question_type": "fill_blank",
+        "question_text": "Excuse me, where is the ___ office? (ticket)",
+        "options_json": [],
+        "correct_answer": "ticket",
+        "accepted_answers_json": [
+          "ticket"
+        ],
+        "close_answers_json": [
+          "tickets"
+        ]
+      },
+      {
+        "id": 11411,
+        "theme_id": 114,
+        "question_type": "true_false",
+        "question_text": "A one-way ticket lets you travel there and back.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "False",
+        "accepted_answers_json": [
+          "False",
+          "f",
+          "no",
+          "incorrect",
+          "wrong",
+          "faux"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11412,
+        "theme_id": 114,
+        "question_type": "multiple_choice",
+        "question_text": "What does \"window seat\" mean?",
+        "options_json": [
+          "A seat next to the window",
+          "A seat in the aisle",
+          "A seat at the front door",
+          "A seat outside the plane"
+        ],
+        "correct_answer": "A seat next to the window",
+        "accepted_answers_json": [
+          "A seat next to the window",
+          "a seat by the window"
+        ],
+        "close_answers_json": [
+          "aisle seat"
+        ]
+      }
+    ],
+    "115": [
+      {
+        "id": 11501,
+        "theme_id": 115,
+        "question_type": "multiple_choice",
+        "question_text": "Which linking word shows cause?",
+        "options_json": [
+          "Because",
+          "Although",
+          "However",
+          "Unless"
+        ],
+        "correct_answer": "Because",
+        "accepted_answers_json": [
+          "Because",
+          "as",
+          "since"
+        ],
+        "close_answers_json": [
+          "although"
+        ]
+      },
+      {
+        "id": 11502,
+        "theme_id": 115,
+        "question_type": "fill_blank",
+        "question_text": "\"I stayed home ___ it was raining.\" (because / although)",
+        "options_json": [],
+        "correct_answer": "because",
+        "accepted_answers_json": [
+          "because",
+          "as"
+        ],
+        "close_answers_json": [
+          "although"
+        ]
+      },
+      {
+        "id": 11503,
+        "theme_id": 115,
+        "question_type": "true_false",
+        "question_text": "\"Despite\" is followed by a noun or -ing form, not a full finite clause.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11504,
+        "theme_id": 115,
+        "question_type": "multiple_choice",
+        "question_text": "What does 'look after' mean?",
+        "options_json": [
+          "Take care of",
+          "Search for",
+          "Admire from far",
+          "Postpone"
+        ],
+        "correct_answer": "Take care of",
+        "accepted_answers_json": [
+          "Take care of",
+          "care for"
+        ],
+        "close_answers_json": [
+          "look for"
+        ]
+      },
+      {
+        "id": 11505,
+        "theme_id": 115,
+        "question_type": "fill_blank",
+        "question_text": "Phrasal verb: \"We have to ___ off the meeting.\" (put / take)",
+        "options_json": [],
+        "correct_answer": "put",
+        "accepted_answers_json": [
+          "put"
+        ],
+        "close_answers_json": [
+          "take"
+        ]
+      },
+      {
+        "id": 11506,
+        "theme_id": 115,
+        "question_type": "multiple_choice",
+        "question_text": "Which word shows contrast?",
+        "options_json": [
+          "Although",
+          "Because",
+          "So",
+          "Moreover"
+        ],
+        "correct_answer": "Although",
+        "accepted_answers_json": [
+          "Although",
+          "however",
+          "but",
+          "even though"
+        ],
+        "close_answers_json": [
+          "because"
+        ]
+      },
+      {
+        "id": 11507,
+        "theme_id": 115,
+        "question_type": "true_false",
+        "question_text": "\"Give up\" means to stop trying.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11508,
+        "theme_id": 115,
+        "question_type": "fill_blank",
+        "question_text": "\"I'm looking forward ___ meeting you.\" (to / for)",
+        "options_json": [],
+        "correct_answer": "to",
+        "accepted_answers_json": [
+          "to"
+        ],
+        "close_answers_json": [
+          "for"
+        ]
+      },
+      {
+        "id": 11509,
+        "theme_id": 115,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: \"He was tired, ___ he continued working.\"",
+        "options_json": [
+          "but",
+          "so",
+          "because",
+          "therefore"
+        ],
+        "correct_answer": "but",
+        "accepted_answers_json": [
+          "but",
+          "however"
+        ],
+        "close_answers_json": [
+          "so"
+        ]
+      },
+      {
+        "id": 11510,
+        "theme_id": 115,
+        "question_type": "fill_blank",
+        "question_text": "Phrasal verb meaning \"to begin a journey\": set ___.",
+        "options_json": [],
+        "correct_answer": "off",
+        "accepted_answers_json": [
+          "off",
+          "out"
+        ],
+        "close_answers_json": [
+          "up"
+        ]
+      },
+      {
+        "id": 11511,
+        "theme_id": 115,
+        "question_type": "true_false",
+        "question_text": "\"Find out\" means to discover information.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11512,
+        "theme_id": 115,
+        "question_type": "multiple_choice",
+        "question_text": "What does 'turn down' mean (an offer)?",
+        "options_json": [
+          "Reject",
+          "Accept",
+          "Increase",
+          "Postpone"
+        ],
+        "correct_answer": "Reject",
+        "accepted_answers_json": [
+          "Reject",
+          "refuse",
+          "decline"
+        ],
+        "close_answers_json": [
+          "accept"
+        ]
+      }
+    ],
+    "116": [
+      {
+        "id": 11601,
+        "theme_id": 116,
+        "question_type": "fill_blank",
+        "question_text": "Third conditional: \"If she had studied, she ___ passed.\"",
+        "options_json": [],
+        "correct_answer": "would have",
+        "accepted_answers_json": [
+          "would have",
+          "would've"
+        ],
+        "close_answers_json": [
+          "would"
+        ]
+      },
+      {
+        "id": 11602,
+        "theme_id": 116,
+        "question_type": "multiple_choice",
+        "question_text": "Which sentence is third conditional?",
+        "options_json": [
+          "If I had known, I would have told you",
+          "If I know, I will tell you",
+          "If I knew, I would tell you",
+          "If I know, I told you"
+        ],
+        "correct_answer": "If I had known, I would have told you",
+        "accepted_answers_json": [
+          "If I had known, I would have told you"
+        ],
+        "close_answers_json": [
+          "if i knew"
+        ]
+      },
+      {
+        "id": 11603,
+        "theme_id": 116,
+        "question_type": "true_false",
+        "question_text": "The third conditional describes unreal past situations and imagined past results.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11604,
+        "theme_id": 116,
+        "question_type": "fill_blank",
+        "question_text": "Mixed conditional: \"If he had trained harder, he ___ be a champion now.\"",
+        "options_json": [],
+        "correct_answer": "would",
+        "accepted_answers_json": [
+          "would"
+        ],
+        "close_answers_json": [
+          "would have"
+        ]
+      },
+      {
+        "id": 11605,
+        "theme_id": 116,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: 'If I ___ you, I would have apologised.'",
+        "options_json": [
+          "had been",
+          "am",
+          "would be",
+          "will be"
+        ],
+        "correct_answer": "had been",
+        "accepted_answers_json": [
+          "had been",
+          "were"
+        ],
+        "close_answers_json": [
+          "am"
+        ]
+      },
+      {
+        "id": 11606,
+        "theme_id": 116,
+        "question_type": "fill_blank",
+        "question_text": "\"If only I ___ earlier!\" (regret about the past)",
+        "options_json": [],
+        "correct_answer": "had known",
+        "accepted_answers_json": [
+          "had known",
+          "knew"
+        ],
+        "close_answers_json": [
+          "know"
+        ]
+      },
+      {
+        "id": 11607,
+        "theme_id": 116,
+        "question_type": "multiple_choice",
+        "question_text": "Third conditional structure:",
+        "options_json": [
+          "If + past perfect, would have + past participle",
+          "If + past simple, would + base",
+          "If + present, will + base",
+          "If + past perfect, would + base"
+        ],
+        "correct_answer": "If + past perfect, would have + past participle",
+        "accepted_answers_json": [
+          "If + past perfect, would have + past participle"
+        ],
+        "close_answers_json": [
+          "if + past simple"
+        ]
+      },
+      {
+        "id": 11608,
+        "theme_id": 116,
+        "question_type": "true_false",
+        "question_text": "\"Could have\" and \"might have\" can replace \"would have\" in third conditionals.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11609,
+        "theme_id": 116,
+        "question_type": "fill_blank",
+        "question_text": "If they had left earlier, they ___ not have missed the train. (would)",
+        "options_json": [],
+        "correct_answer": "would",
+        "accepted_answers_json": [
+          "would"
+        ],
+        "close_answers_json": [
+          "will"
+        ]
+      },
+      {
+        "id": 11610,
+        "theme_id": 116,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: 'Had I known, I ___ differently.'",
+        "options_json": [
+          "would have acted",
+          "would act",
+          "acted",
+          "had acted"
+        ],
+        "correct_answer": "would have acted",
+        "accepted_answers_json": [
+          "would have acted",
+          "would've acted"
+        ],
+        "close_answers_json": [
+          "would act"
+        ]
+      },
+      {
+        "id": 11611,
+        "theme_id": 116,
+        "question_type": "true_false",
+        "question_text": "Inversion (Had I known...) removes \"if\" and moves the auxiliary to the front.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11612,
+        "theme_id": 116,
+        "question_type": "fill_blank",
+        "question_text": "If she ___ more careful, she would not have lost her passport. (be)",
+        "options_json": [],
+        "correct_answer": "had been",
+        "accepted_answers_json": [
+          "had been"
+        ],
+        "close_answers_json": [
+          "was"
+        ]
+      }
+    ],
+    "117": [
+      {
+        "id": 11701,
+        "theme_id": 117,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the passive form: \"The book ___ by J.K. Rowling.\"",
+        "options_json": [
+          "was written",
+          "wrote",
+          "is writing",
+          "has wrote"
+        ],
+        "correct_answer": "was written",
+        "accepted_answers_json": [
+          "was written"
+        ],
+        "close_answers_json": [
+          "wrote"
+        ]
+      },
+      {
+        "id": 11702,
+        "theme_id": 117,
+        "question_type": "fill_blank",
+        "question_text": "Passive: \"The bridge ___ in 1990.\" (build)",
+        "options_json": [],
+        "correct_answer": "was built",
+        "accepted_answers_json": [
+          "was built"
+        ],
+        "close_answers_json": [
+          "built"
+        ]
+      },
+      {
+        "id": 11703,
+        "theme_id": 117,
+        "question_type": "true_false",
+        "question_text": "In passive voice, the object of the active sentence becomes the subject.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11704,
+        "theme_id": 117,
+        "question_type": "multiple_choice",
+        "question_text": "He said, 'I am tired.' → He said that he ___ tired.",
+        "options_json": [
+          "was",
+          "is",
+          "has been",
+          "will be"
+        ],
+        "correct_answer": "was",
+        "accepted_answers_json": [
+          "was"
+        ],
+        "close_answers_json": [
+          "is"
+        ]
+      },
+      {
+        "id": 11705,
+        "theme_id": 117,
+        "question_type": "fill_blank",
+        "question_text": "'Where do you live?' she asked. → She asked where I ___.",
+        "options_json": [],
+        "correct_answer": "lived",
+        "accepted_answers_json": [
+          "lived"
+        ],
+        "close_answers_json": [
+          "live"
+        ]
+      },
+      {
+        "id": 11706,
+        "theme_id": 117,
+        "question_type": "multiple_choice",
+        "question_text": "Which tense is used in 'The report has been finished'?",
+        "options_json": [
+          "Present Perfect Passive",
+          "Past Simple Passive",
+          "Present Continuous Passive",
+          "Future Passive"
+        ],
+        "correct_answer": "Present Perfect Passive",
+        "accepted_answers_json": [
+          "Present Perfect Passive"
+        ],
+        "close_answers_json": [
+          "past simple passive"
+        ]
+      },
+      {
+        "id": 11707,
+        "theme_id": 117,
+        "question_type": "true_false",
+        "question_text": "In reported questions, the word order becomes statement order (no do / does).",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11708,
+        "theme_id": 117,
+        "question_type": "fill_blank",
+        "question_text": "Reported command: 'Don't touch it!' → He told us ___ touch it.",
+        "options_json": [],
+        "correct_answer": "not to",
+        "accepted_answers_json": [
+          "not to"
+        ],
+        "close_answers_json": [
+          "not"
+        ]
+      },
+      {
+        "id": 11709,
+        "theme_id": 117,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the passive: 'They are repairing the road.'",
+        "options_json": [
+          "The road is being repaired",
+          "The road is repairing",
+          "The road was repaired",
+          "The road has repaired"
+        ],
+        "correct_answer": "The road is being repaired",
+        "accepted_answers_json": [
+          "The road is being repaired"
+        ],
+        "close_answers_json": [
+          "the road was repaired"
+        ]
+      },
+      {
+        "id": 11710,
+        "theme_id": 117,
+        "question_type": "fill_blank",
+        "question_text": "Future passive: 'The results ___ announced tomorrow.' (will / be)",
+        "options_json": [],
+        "correct_answer": "will be",
+        "accepted_answers_json": [
+          "will be"
+        ],
+        "close_answers_json": [
+          "will"
+        ]
+      },
+      {
+        "id": 11711,
+        "theme_id": 117,
+        "question_type": "true_false",
+        "question_text": "\"By + agent\" is optional in passive sentences when the agent is unknown or unimportant.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11712,
+        "theme_id": 117,
+        "question_type": "multiple_choice",
+        "question_text": "'I will call you,' he promised. → He promised that he ___ call me.",
+        "options_json": [
+          "would",
+          "will",
+          "can",
+          "shall"
+        ],
+        "correct_answer": "would",
+        "accepted_answers_json": [
+          "would"
+        ],
+        "close_answers_json": [
+          "will"
+        ]
+      }
+    ],
+    "118": [
+      {
+        "id": 11801,
+        "theme_id": 118,
+        "question_type": "multiple_choice",
+        "question_text": "Which is a formal email opening?",
+        "options_json": [
+          "Hey man",
+          "Dear Mr. Smith,",
+          "Yo!",
+          "Hi dude"
+        ],
+        "correct_answer": "Dear Mr. Smith,",
+        "accepted_answers_json": [
+          "Dear Mr. Smith,",
+          "Dear Sir or Madam"
+        ],
+        "close_answers_json": [
+          "hi"
+        ]
+      },
+      {
+        "id": 11802,
+        "theme_id": 118,
+        "question_type": "fill_blank",
+        "question_text": "Complete: 'I hope this email ___ you well.'",
+        "options_json": [],
+        "correct_answer": "finds",
+        "accepted_answers_json": [
+          "finds"
+        ],
+        "close_answers_json": [
+          "found"
+        ]
+      },
+      {
+        "id": 11803,
+        "theme_id": 118,
+        "question_type": "true_false",
+        "question_text": "\"Please find attached the report\" is professional English.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11804,
+        "theme_id": 118,
+        "question_type": "multiple_choice",
+        "question_text": "A polite sign-off for a formal application:",
+        "options_json": [
+          "Cheers mate",
+          "Sincerely yours,",
+          "XOXO",
+          "Later"
+        ],
+        "correct_answer": "Sincerely yours,",
+        "accepted_answers_json": [
+          "Sincerely yours,",
+          "Yours sincerely",
+          "Kind regards",
+          "Best regards"
+        ],
+        "close_answers_json": [
+          "cheers"
+        ]
+      },
+      {
+        "id": 11805,
+        "theme_id": 118,
+        "question_type": "fill_blank",
+        "question_text": "Business idiom: \"Let's ___ base next week.\" (touch / kick)",
+        "options_json": [],
+        "correct_answer": "touch",
+        "accepted_answers_json": [
+          "touch"
+        ],
+        "close_answers_json": [
+          "kick"
+        ]
+      },
+      {
+        "id": 11806,
+        "theme_id": 118,
+        "question_type": "multiple_choice",
+        "question_text": "\"Ballpark figure\" means...",
+        "options_json": [
+          "An exact calculation",
+          "A rough estimate",
+          "A final invoice",
+          "A small discount"
+        ],
+        "correct_answer": "A rough estimate",
+        "accepted_answers_json": [
+          "A rough estimate",
+          "approximate figure",
+          "ballpark estimate"
+        ],
+        "close_answers_json": [
+          "exact calculation"
+        ]
+      },
+      {
+        "id": 11807,
+        "theme_id": 118,
+        "question_type": "true_false",
+        "question_text": "\"To touch base\" means to briefly contact someone for an update.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11808,
+        "theme_id": 118,
+        "question_type": "fill_blank",
+        "question_text": "Polite disagreement: 'With all due ___, I see it differently.'",
+        "options_json": [],
+        "correct_answer": "respect",
+        "accepted_answers_json": [
+          "respect"
+        ],
+        "close_answers_json": [
+          "regard"
+        ]
+      },
+      {
+        "id": 11809,
+        "theme_id": 118,
+        "question_type": "multiple_choice",
+        "question_text": "What does 'to step down' mean?",
+        "options_json": [
+          "To resign",
+          "To be promoted",
+          "To start a project",
+          "To increase salary"
+        ],
+        "correct_answer": "To resign",
+        "accepted_answers_json": [
+          "To resign",
+          "resign",
+          "leave the position"
+        ],
+        "close_answers_json": [
+          "promoted"
+        ]
+      },
+      {
+        "id": 11810,
+        "theme_id": 118,
+        "question_type": "fill_blank",
+        "question_text": "\"Could you ___ on that point?\" (explain in more detail)",
+        "options_json": [],
+        "correct_answer": "elaborate",
+        "accepted_answers_json": [
+          "elaborate",
+          "explain"
+        ],
+        "close_answers_json": [
+          "repeat"
+        ]
+      },
+      {
+        "id": 11811,
+        "theme_id": 118,
+        "question_type": "true_false",
+        "question_text": "A \"deadline\" is the final date by which something must be done.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11812,
+        "theme_id": 118,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the professional phrase:",
+        "options_json": [
+          "Let's circle back to this later",
+          "Lets see you later",
+          "Call me maybe",
+          "We will see"
+        ],
+        "correct_answer": "Let's circle back to this later",
+        "accepted_answers_json": [
+          "Let's circle back to this later",
+          "We can circle back later"
+        ],
+        "close_answers_json": [
+          "call me"
+        ]
+      }
+    ],
+    "119": [
+      {
+        "id": 11901,
+        "theme_id": 119,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: 'The lights are on — he ___ be home.'",
+        "options_json": [
+          "must",
+          "might not",
+          "can't",
+          "needn't"
+        ],
+        "correct_answer": "must",
+        "accepted_answers_json": [
+          "must"
+        ],
+        "close_answers_json": [
+          "might"
+        ]
+      },
+      {
+        "id": 11902,
+        "theme_id": 119,
+        "question_type": "fill_blank",
+        "question_text": "'He ___ have left early — his coat is still here.' (can't / must)",
+        "options_json": [],
+        "correct_answer": "can't",
+        "accepted_answers_json": [
+          "can't",
+          "cannot",
+          "can not"
+        ],
+        "close_answers_json": [
+          "must"
+        ]
+      },
+      {
+        "id": 11903,
+        "theme_id": 119,
+        "question_type": "true_false",
+        "question_text": "\"Must have + past participle\" expresses a strong deduction about the past.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11904,
+        "theme_id": 119,
+        "question_type": "multiple_choice",
+        "question_text": "Which means \"it was possible but did not happen\"?",
+        "options_json": [
+          "might have happened",
+          "must have happened",
+          "had to happen",
+          "should happen"
+        ],
+        "correct_answer": "might have happened",
+        "accepted_answers_json": [
+          "might have happened",
+          "might have",
+          "could have"
+        ],
+        "close_answers_json": [
+          "must have"
+        ]
+      },
+      {
+        "id": 11905,
+        "theme_id": 119,
+        "question_type": "fill_blank",
+        "question_text": "Regret: 'I ___ have studied harder for that exam.' (should / would)",
+        "options_json": [],
+        "correct_answer": "should",
+        "accepted_answers_json": [
+          "should"
+        ],
+        "close_answers_json": [
+          "would"
+        ]
+      },
+      {
+        "id": 11906,
+        "theme_id": 119,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: 'You ___ have told me earlier!' (criticism)",
+        "options_json": [
+          "should",
+          "must",
+          "may",
+          "can"
+        ],
+        "correct_answer": "should",
+        "accepted_answers_json": [
+          "should",
+          "could"
+        ],
+        "close_answers_json": [
+          "may"
+        ]
+      },
+      {
+        "id": 11907,
+        "theme_id": 119,
+        "question_type": "true_false",
+        "question_text": "\"Needn't have + past participle\" means an action was unnecessary but it happened.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11908,
+        "theme_id": 119,
+        "question_type": "fill_blank",
+        "question_text": "'She's not answering — she ___ be asleep.' (might / must)",
+        "options_json": [],
+        "correct_answer": "might",
+        "accepted_answers_json": [
+          "might",
+          "may",
+          "could"
+        ],
+        "close_answers_json": [
+          "must"
+        ]
+      },
+      {
+        "id": 11909,
+        "theme_id": 119,
+        "question_type": "multiple_choice",
+        "question_text": "Which modal expresses a strong obligation in the past?",
+        "options_json": [
+          "Had to",
+          "Must",
+          "Have to",
+          "Should"
+        ],
+        "correct_answer": "Had to",
+        "accepted_answers_json": [
+          "Had to"
+        ],
+        "close_answers_json": [
+          "must"
+        ]
+      },
+      {
+        "id": 11910,
+        "theme_id": 119,
+        "question_type": "fill_blank",
+        "question_text": "'He ___ have arrived by now; the train was on time.' (should)",
+        "options_json": [],
+        "correct_answer": "should",
+        "accepted_answers_json": [
+          "should"
+        ],
+        "close_answers_json": [
+          "will"
+        ]
+      },
+      {
+        "id": 11911,
+        "theme_id": 119,
+        "question_type": "true_false",
+        "question_text": "\"May have + past participle\" expresses a possible past event.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 11912,
+        "theme_id": 119,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: 'You ___ not have bought it — we already had one.' (unnecessary)",
+        "options_json": [
+          "need",
+          "must",
+          "should",
+          "can"
+        ],
+        "correct_answer": "need",
+        "accepted_answers_json": [
+          "need",
+          "didnt need to"
+        ],
+        "close_answers_json": [
+          "must"
+        ]
+      }
+    ],
+    "120": [
+      {
+        "id": 12001,
+        "theme_id": 120,
+        "question_type": "multiple_choice",
+        "question_text": "Which word means 'able to be trusted'?",
+        "options_json": [
+          "Reliable",
+          "Available",
+          "Capable",
+          "Probable"
+        ],
+        "correct_answer": "Reliable",
+        "accepted_answers_json": [
+          "Reliable",
+          "trustworthy",
+          "dependable"
+        ],
+        "close_answers_json": [
+          "capable"
+        ]
+      },
+      {
+        "id": 12002,
+        "theme_id": 120,
+        "question_type": "fill_blank",
+        "question_text": "Collocation: 'make a ___' (decide)",
+        "options_json": [],
+        "correct_answer": "decision",
+        "accepted_answers_json": [
+          "decision",
+          "choice"
+        ],
+        "close_answers_json": [
+          "plan"
+        ]
+      },
+      {
+        "id": 12003,
+        "theme_id": 120,
+        "question_type": "true_false",
+        "question_text": "\"Commit a crime\" is the correct collocation (not \"do a crime\").",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12004,
+        "theme_id": 120,
+        "question_type": "multiple_choice",
+        "question_text": "Which word means 'a small but important difference in meaning'?",
+        "options_json": [
+          "Nuance",
+          "Tendency",
+          "Outcome",
+          "Priority"
+        ],
+        "correct_answer": "Nuance",
+        "accepted_answers_json": [
+          "Nuance",
+          "subtlety"
+        ],
+        "close_answers_json": [
+          "outcome"
+        ]
+      },
+      {
+        "id": 12005,
+        "theme_id": 120,
+        "question_type": "fill_blank",
+        "question_text": "Collocation: 'play a ___ role' (important)",
+        "options_json": [],
+        "correct_answer": "key",
+        "accepted_answers_json": [
+          "key",
+          "crucial",
+          "vital",
+          "major",
+          "main"
+        ],
+        "close_answers_json": [
+          "little"
+        ]
+      },
+      {
+        "id": 12006,
+        "theme_id": 120,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: 'The new policy had a significant ___ on sales.'",
+        "options_json": [
+          "impact",
+          "affect",
+          "effect to",
+          "influence on"
+        ],
+        "correct_answer": "impact",
+        "accepted_answers_json": [
+          "impact",
+          "effect",
+          "influence"
+        ],
+        "close_answers_json": [
+          "affect"
+        ]
+      },
+      {
+        "id": 12007,
+        "theme_id": 120,
+        "question_type": "true_false",
+        "question_text": "\"Affect\" is usually a verb and \"effect\" is usually a noun.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12008,
+        "theme_id": 120,
+        "question_type": "fill_blank",
+        "question_text": "Word meaning \"impossible to believe\": ___",
+        "options_json": [],
+        "correct_answer": "unbelievable",
+        "accepted_answers_json": [
+          "unbelievable",
+          "incredible",
+          "implausible"
+        ],
+        "close_answers_json": [
+          "believable"
+        ]
+      },
+      {
+        "id": 12009,
+        "theme_id": 120,
+        "question_type": "multiple_choice",
+        "question_text": "Which is a formal synonym of 'help'?",
+        "options_json": [
+          "Assist",
+          "Aid with",
+          "Support to",
+          "Help out with"
+        ],
+        "correct_answer": "Assist",
+        "accepted_answers_json": [
+          "Assist",
+          "aid",
+          "support"
+        ],
+        "close_answers_json": [
+          "help"
+        ]
+      },
+      {
+        "id": 12010,
+        "theme_id": 120,
+        "question_type": "fill_blank",
+        "question_text": "Collocation: 'achieve a ___' (goal)",
+        "options_json": [],
+        "correct_answer": "goal",
+        "accepted_answers_json": [
+          "goal",
+          "target",
+          "objective",
+          "aim"
+        ],
+        "close_answers_json": [
+          "dream"
+        ]
+      },
+      {
+        "id": 12011,
+        "theme_id": 120,
+        "question_type": "true_false",
+        "question_text": "\"Outcome\" means the result of an action or process.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12012,
+        "theme_id": 120,
+        "question_type": "multiple_choice",
+        "question_text": "Which word means 'showing good judgement and common sense'?",
+        "options_json": [
+          "Sensible",
+          "Sensitive",
+          "Sensational",
+          "Sensorial"
+        ],
+        "correct_answer": "Sensible",
+        "accepted_answers_json": [
+          "Sensible",
+          "reasonable",
+          "prudent"
+        ],
+        "close_answers_json": [
+          "sensitive"
+        ]
+      }
+    ],
+    "121": [
+      {
+        "id": 12101,
+        "theme_id": 121,
+        "question_type": "fill_blank",
+        "question_text": "Negative inversion: \"Seldom ___ such a brilliant performance!\"",
+        "options_json": [],
+        "correct_answer": "have I seen",
+        "accepted_answers_json": [
+          "have I seen"
+        ],
+        "close_answers_json": [
+          "I have seen"
+        ]
+      },
+      {
+        "id": 12102,
+        "theme_id": 121,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct inversion:",
+        "options_json": [
+          "Hardly had we arrived when the storm began",
+          "Hardly we had arrived when the storm began",
+          "Hardly had arrived we when the storm began",
+          "Hardly did we arrived"
+        ],
+        "correct_answer": "Hardly had we arrived when the storm began",
+        "accepted_answers_json": [
+          "Hardly had we arrived when the storm began"
+        ],
+        "close_answers_json": [
+          "hardly we had arrived"
+        ]
+      },
+      {
+        "id": 12103,
+        "theme_id": 121,
+        "question_type": "true_false",
+        "question_text": "After negative adverbials at the start of a sentence, we invert subject and auxiliary.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12104,
+        "theme_id": 121,
+        "question_type": "fill_blank",
+        "question_text": "Complete: 'Not only ___ the exam, but she also got the highest mark.' (pass)",
+        "options_json": [],
+        "correct_answer": "did she pass",
+        "accepted_answers_json": [
+          "did she pass"
+        ],
+        "close_answers_json": [
+          "she passed"
+        ]
+      },
+      {
+        "id": 12105,
+        "theme_id": 121,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: 'Under no circumstances ___ this door.'",
+        "options_json": [
+          "should you open",
+          "you should open",
+          "you open",
+          "do you should open"
+        ],
+        "correct_answer": "should you open",
+        "accepted_answers_json": [
+          "should you open",
+          "must you open"
+        ],
+        "close_answers_json": [
+          "you should open"
+        ]
+      },
+      {
+        "id": 12106,
+        "theme_id": 121,
+        "question_type": "fill_blank",
+        "question_text": "Inversion: 'No sooner had he sat down ___ the phone rang.'",
+        "options_json": [],
+        "correct_answer": "than",
+        "accepted_answers_json": [
+          "than"
+        ],
+        "close_answers_json": [
+          "when"
+        ]
+      },
+      {
+        "id": 12107,
+        "theme_id": 121,
+        "question_type": "true_false",
+        "question_text": "\"Little did she know what lay ahead\" is correct negative inversion.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12108,
+        "theme_id": 121,
+        "question_type": "multiple_choice",
+        "question_text": "Which phrase uses inversion correctly?",
+        "options_json": [
+          "Rarely do we see such talent",
+          "Rarely we see such talent",
+          "Rarely see we such talent",
+          "Rarely did we saw such talent"
+        ],
+        "correct_answer": "Rarely do we see such talent",
+        "accepted_answers_json": [
+          "Rarely do we see such talent"
+        ],
+        "close_answers_json": [
+          "rarely we see"
+        ]
+      },
+      {
+        "id": 12109,
+        "theme_id": 121,
+        "question_type": "fill_blank",
+        "question_text": "Complete: 'Hardly ___ the meeting started when the alarm went off.' (have / had)",
+        "options_json": [],
+        "correct_answer": "had",
+        "accepted_answers_json": [
+          "had"
+        ],
+        "close_answers_json": [
+          "have"
+        ]
+      },
+      {
+        "id": 12110,
+        "theme_id": 121,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the emphatic structure:",
+        "options_json": [
+          "It was John who solved the problem",
+          "It was John which solved the problem",
+          "It is John who solved the problem yesterday",
+          "Was John who solved the problem"
+        ],
+        "correct_answer": "It was John who solved the problem",
+        "accepted_answers_json": [
+          "It was John who solved the problem"
+        ],
+        "close_answers_json": [
+          "it was john which"
+        ]
+      },
+      {
+        "id": 12111,
+        "theme_id": 121,
+        "question_type": "true_false",
+        "question_text": "\"Not until later did we discover the truth\" uses inversion after \"not until\".",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12112,
+        "theme_id": 121,
+        "question_type": "fill_blank",
+        "question_text": "Complete: 'Scarcely had we left ___ it started raining.'",
+        "options_json": [],
+        "correct_answer": "when",
+        "accepted_answers_json": [
+          "when",
+          "before"
+        ],
+        "close_answers_json": [
+          "than"
+        ]
+      }
+    ],
+    "122": [
+      {
+        "id": 12201,
+        "theme_id": 122,
+        "question_type": "multiple_choice",
+        "question_text": "Which is a cleft sentence?",
+        "options_json": [
+          "What impressed me most was her honesty",
+          "Her honesty impressed me most",
+          "She was very honest",
+          "I was impressed by her honesty"
+        ],
+        "correct_answer": "What impressed me most was her honesty",
+        "accepted_answers_json": [
+          "What impressed me most was her honesty"
+        ],
+        "close_answers_json": [
+          "her honesty impressed me"
+        ]
+      },
+      {
+        "id": 12202,
+        "theme_id": 122,
+        "question_type": "fill_blank",
+        "question_text": "Cleft: 'It was the manager ___ made the final decision.'",
+        "options_json": [],
+        "correct_answer": "who",
+        "accepted_answers_json": [
+          "who",
+          "that"
+        ],
+        "close_answers_json": [
+          "which"
+        ]
+      },
+      {
+        "id": 12203,
+        "theme_id": 122,
+        "question_type": "true_false",
+        "question_text": "Cleft sentences are used to focus attention on a particular part of a sentence.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12204,
+        "theme_id": 122,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct relative clause:",
+        "options_json": [
+          "The man whom I met is a doctor",
+          "The man which I met is a doctor",
+          "The man who I met him is a doctor",
+          "The man whose I met is a doctor"
+        ],
+        "correct_answer": "The man whom I met is a doctor",
+        "accepted_answers_json": [
+          "The man whom I met is a doctor",
+          "the man who i met is a doctor",
+          "the man i met is a doctor"
+        ],
+        "close_answers_json": [
+          "the man which"
+        ]
+      },
+      {
+        "id": 12205,
+        "theme_id": 122,
+        "question_type": "fill_blank",
+        "question_text": "'The house, ___ roof was damaged, is being repaired.'",
+        "options_json": [],
+        "correct_answer": "whose",
+        "accepted_answers_json": [
+          "whose"
+        ],
+        "close_answers_json": [
+          "which"
+        ]
+      },
+      {
+        "id": 12206,
+        "theme_id": 122,
+        "question_type": "multiple_choice",
+        "question_text": "Which relative pronoun refers to things in defining clauses?",
+        "options_json": [
+          "That",
+          "Who",
+          "Whom",
+          "Whose"
+        ],
+        "correct_answer": "That",
+        "accepted_answers_json": [
+          "That",
+          "which"
+        ],
+        "close_answers_json": [
+          "who"
+        ]
+      },
+      {
+        "id": 12207,
+        "theme_id": 122,
+        "question_type": "true_false",
+        "question_text": "Non-defining relative clauses are separated by commas.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12208,
+        "theme_id": 122,
+        "question_type": "fill_blank",
+        "question_text": "Cleft with 'what': '___ surprised me was his complete honesty.'",
+        "options_json": [],
+        "correct_answer": "What",
+        "accepted_answers_json": [
+          "What"
+        ],
+        "close_answers_json": [
+          "That"
+        ]
+      },
+      {
+        "id": 12209,
+        "theme_id": 122,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct sentence:",
+        "options_json": [
+          "The results, which were expected, arrived late",
+          "The results, that were expected, arrived late",
+          "The results which, were expected, arrived late",
+          "The results, what were expected, arrived late"
+        ],
+        "correct_answer": "The results, which were expected, arrived late",
+        "accepted_answers_json": [
+          "The results, which were expected, arrived late"
+        ],
+        "close_answers_json": [
+          "the results that were expected"
+        ]
+      },
+      {
+        "id": 12210,
+        "theme_id": 122,
+        "question_type": "fill_blank",
+        "question_text": "Cleft: 'It was in Paris ___ we first met.'",
+        "options_json": [],
+        "correct_answer": "that",
+        "accepted_answers_json": [
+          "that"
+        ],
+        "close_answers_json": [
+          "where"
+        ]
+      },
+      {
+        "id": 12211,
+        "theme_id": 122,
+        "question_type": "true_false",
+        "question_text": "\"It is / was ... that / who ...\" is the most common cleft structure.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12212,
+        "theme_id": 122,
+        "question_type": "multiple_choice",
+        "question_text": "Which sentence uses 'whose' correctly?",
+        "options_json": [
+          "The woman whose son is a doctor",
+          "The woman who's son is a doctor",
+          "The woman which son is a doctor",
+          "The woman that son is a doctor"
+        ],
+        "correct_answer": "The woman whose son is a doctor",
+        "accepted_answers_json": [
+          "The woman whose son is a doctor"
+        ],
+        "close_answers_json": [
+          "the woman whos son"
+        ]
+      }
+    ],
+    "123": [
+      {
+        "id": 12301,
+        "theme_id": 123,
+        "question_type": "fill_blank",
+        "question_text": "Subjunctive: 'It is essential that he ___ present.' (be / is)",
+        "options_json": [],
+        "correct_answer": "be",
+        "accepted_answers_json": [
+          "be"
+        ],
+        "close_answers_json": [
+          "is"
+        ]
+      },
+      {
+        "id": 12302,
+        "theme_id": 123,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the correct subjunctive:",
+        "options_json": [
+          "I suggest that she be promoted",
+          "I suggest that she is promoted",
+          "I suggest her be promoted",
+          "I suggest that she was promoted"
+        ],
+        "correct_answer": "I suggest that she be promoted",
+        "accepted_answers_json": [
+          "I suggest that she be promoted",
+          "I suggest she be promoted",
+          "I suggest that she should be promoted"
+        ],
+        "close_answers_json": [
+          "she is promoted"
+        ]
+      },
+      {
+        "id": 12303,
+        "theme_id": 123,
+        "question_type": "true_false",
+        "question_text": "In the subjunctive, the base form of the verb is used (e.g. \"that he go\").",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12304,
+        "theme_id": 123,
+        "question_type": "fill_blank",
+        "question_text": "Formal conditional without if: '___ I known, I would have acted differently.'",
+        "options_json": [],
+        "correct_answer": "Had",
+        "accepted_answers_json": [
+          "Had"
+        ],
+        "close_answers_json": [
+          "If"
+        ]
+      },
+      {
+        "id": 12305,
+        "theme_id": 123,
+        "question_type": "multiple_choice",
+        "question_text": "Choose: '___ you require assistance, please contact us.'",
+        "options_json": [
+          "Should",
+          "If should",
+          "Would",
+          "Had"
+        ],
+        "correct_answer": "Should",
+        "accepted_answers_json": [
+          "Should",
+          "if you should"
+        ],
+        "close_answers_json": [
+          "would"
+        ]
+      },
+      {
+        "id": 12306,
+        "theme_id": 123,
+        "question_type": "fill_blank",
+        "question_text": "\"If I ___ you, I would accept the offer.\" (subjunctive)",
+        "options_json": [],
+        "correct_answer": "were",
+        "accepted_answers_json": [
+          "were",
+          "was"
+        ],
+        "close_answers_json": [
+          "am"
+        ]
+      },
+      {
+        "id": 12307,
+        "theme_id": 123,
+        "question_type": "true_false",
+        "question_text": "\"Were it not for your help, we would have failed\" is a formal inverted conditional.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12308,
+        "theme_id": 123,
+        "question_type": "multiple_choice",
+        "question_text": "Which verb typically triggers the subjunctive?",
+        "options_json": [
+          "Demand",
+          "Think",
+          "Believe",
+          "Say"
+        ],
+        "correct_answer": "Demand",
+        "accepted_answers_json": [
+          "Demand",
+          "insist",
+          "suggest",
+          "require",
+          "recommend"
+        ],
+        "close_answers_json": [
+          "think"
+        ]
+      },
+      {
+        "id": 12309,
+        "theme_id": 123,
+        "question_type": "fill_blank",
+        "question_text": "Subjunctive in wishes: 'I wish I ___ more time.' (have / had)",
+        "options_json": [],
+        "correct_answer": "had",
+        "accepted_answers_json": [
+          "had"
+        ],
+        "close_answers_json": [
+          "have"
+        ]
+      },
+      {
+        "id": 12310,
+        "theme_id": 123,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the formal phrase:",
+        "options_json": [
+          "Notwithstanding the delay",
+          "Despite of the delay",
+          "Although of the delay",
+          "In spite the delay"
+        ],
+        "correct_answer": "Notwithstanding the delay",
+        "accepted_answers_json": [
+          "Notwithstanding the delay",
+          "despite the delay",
+          "in spite of the delay"
+        ],
+        "close_answers_json": [
+          "despite of"
+        ]
+      },
+      {
+        "id": 12311,
+        "theme_id": 123,
+        "question_type": "true_false",
+        "question_text": "\"Albeit\" means although and belongs to formal English.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12312,
+        "theme_id": 123,
+        "question_type": "fill_blank",
+        "question_text": "Complete: 'Whether he agrees ___ not, we will proceed.'",
+        "options_json": [],
+        "correct_answer": "or",
+        "accepted_answers_json": [
+          "or"
+        ],
+        "close_answers_json": [
+          "and"
+        ]
+      }
+    ],
+    "124": [
+      {
+        "id": 12401,
+        "theme_id": 124,
+        "question_type": "multiple_choice",
+        "question_text": "Which word means 'temporary, not lasting'?",
+        "options_json": [
+          "Transient",
+          "Eternal",
+          "Stable",
+          "Permanent"
+        ],
+        "correct_answer": "Transient",
+        "accepted_answers_json": [
+          "Transient",
+          "temporary",
+          "brief"
+        ],
+        "close_answers_json": [
+          "eternal"
+        ]
+      },
+      {
+        "id": 12402,
+        "theme_id": 124,
+        "question_type": "fill_blank",
+        "question_text": "Formal verb for 'answer / reply': ___",
+        "options_json": [],
+        "correct_answer": "respond",
+        "accepted_answers_json": [
+          "respond",
+          "reply"
+        ],
+        "close_answers_json": [
+          "ask"
+        ]
+      },
+      {
+        "id": 12403,
+        "theme_id": 124,
+        "question_type": "true_false",
+        "question_text": "\"Albeit\" and \"notwithstanding\" belong to formal written English.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12404,
+        "theme_id": 124,
+        "question_type": "multiple_choice",
+        "question_text": "Which word means 'open to more than one interpretation'?",
+        "options_json": [
+          "Ambiguous",
+          "Explicit",
+          "Clear",
+          "Literal"
+        ],
+        "correct_answer": "Ambiguous",
+        "accepted_answers_json": [
+          "Ambiguous",
+          "vague"
+        ],
+        "close_answers_json": [
+          "explicit"
+        ]
+      },
+      {
+        "id": 12405,
+        "theme_id": 124,
+        "question_type": "fill_blank",
+        "question_text": "Word meaning \"showing extreme care about details\": ___",
+        "options_json": [],
+        "correct_answer": "meticulous",
+        "accepted_answers_json": [
+          "meticulous",
+          "thorough",
+          "scrupulous"
+        ],
+        "close_answers_json": [
+          "careless"
+        ]
+      },
+      {
+        "id": 12406,
+        "theme_id": 124,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the most formal option:",
+        "options_json": [
+          "We regret to inform you",
+          "Sorry to tell you",
+          "Bad news",
+          "Too bad"
+        ],
+        "correct_answer": "We regret to inform you",
+        "accepted_answers_json": [
+          "We regret to inform you",
+          "we are sorry to inform you"
+        ],
+        "close_answers_json": [
+          "sorry"
+        ]
+      },
+      {
+        "id": 12407,
+        "theme_id": 124,
+        "question_type": "true_false",
+        "question_text": "\"Colloquial\" language is informal and typical of everyday speech.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12408,
+        "theme_id": 124,
+        "question_type": "fill_blank",
+        "question_text": "Word meaning \"able to recover quickly after difficulties\": ___",
+        "options_json": [],
+        "correct_answer": "resilient",
+        "accepted_answers_json": [
+          "resilient",
+          "adaptable"
+        ],
+        "close_answers_json": [
+          "fragile"
+        ]
+      },
+      {
+        "id": 12409,
+        "theme_id": 124,
+        "question_type": "multiple_choice",
+        "question_text": "Which word means 'showing no interest or emotion'?",
+        "options_json": [
+          "Apathetic",
+          "Empathetic",
+          "Enthusiastic",
+          "Eager"
+        ],
+        "correct_answer": "Apathetic",
+        "accepted_answers_json": [
+          "Apathetic",
+          "indifferent"
+        ],
+        "close_answers_json": [
+          "empathetic"
+        ]
+      },
+      {
+        "id": 12410,
+        "theme_id": 124,
+        "question_type": "fill_blank",
+        "question_text": "Formal connector meaning 'therefore': ___",
+        "options_json": [],
+        "correct_answer": "hence",
+        "accepted_answers_json": [
+          "hence",
+          "therefore",
+          "thus",
+          "consequently"
+        ],
+        "close_answers_json": [
+          "however"
+        ]
+      },
+      {
+        "id": 12411,
+        "theme_id": 124,
+        "question_type": "true_false",
+        "question_text": "\"Pragmatic\" means dealing with things in a practical, realistic way.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12412,
+        "theme_id": 124,
+        "question_type": "multiple_choice",
+        "question_text": "Choose the precise verb:",
+        "options_json": [
+          "Mitigate the risk",
+          "Lower down the risk",
+          "Make the risk small",
+          "Reduce the risk down"
+        ],
+        "correct_answer": "Mitigate the risk",
+        "accepted_answers_json": [
+          "Mitigate the risk",
+          "reduce the risk",
+          "minimise the risk"
+        ],
+        "close_answers_json": [
+          "increase the risk"
+        ]
+      }
+    ],
+    "125": [
+      {
+        "id": 12501,
+        "theme_id": 125,
+        "question_type": "multiple_choice",
+        "question_text": "What does 'play devil's advocate' mean?",
+        "options_json": [
+          "Argue against an idea to test it",
+          "Betray a friend",
+          "Refuse to speak",
+          "Worship evil"
+        ],
+        "correct_answer": "Argue against an idea to test it",
+        "accepted_answers_json": [
+          "Argue against an idea to test it",
+          "argue the opposite for debate"
+        ],
+        "close_answers_json": [
+          "betray"
+        ]
+      },
+      {
+        "id": 12502,
+        "theme_id": 125,
+        "question_type": "fill_blank",
+        "question_text": "Idiom: 'A double-edged ___.'",
+        "options_json": [],
+        "correct_answer": "sword",
+        "accepted_answers_json": [
+          "sword"
+        ],
+        "close_answers_json": [
+          "blade"
+        ]
+      },
+      {
+        "id": 12503,
+        "theme_id": 125,
+        "question_type": "true_false",
+        "question_text": "\"Burn the candle at both ends\" means to overwork from early morning until late at night.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12504,
+        "theme_id": 125,
+        "question_type": "multiple_choice",
+        "question_text": "What is a \"pyrrhic victory\"?",
+        "options_json": [
+          "A victory at devastating cost",
+          "A cheating victory",
+          "An easy win",
+          "A sports trophy"
+        ],
+        "correct_answer": "A victory at devastating cost",
+        "accepted_answers_json": [
+          "A victory at devastating cost",
+          "a victory that costs more than its worth"
+        ],
+        "close_answers_json": [
+          "easy win"
+        ]
+      },
+      {
+        "id": 12505,
+        "theme_id": 125,
+        "question_type": "fill_blank",
+        "question_text": "Complete: 'Through the ___.' (rumours / gossip)",
+        "options_json": [],
+        "correct_answer": "grapevine",
+        "accepted_answers_json": [
+          "grapevine",
+          "grape vine"
+        ],
+        "close_answers_json": [
+          "window"
+        ]
+      },
+      {
+        "id": 12506,
+        "theme_id": 125,
+        "question_type": "multiple_choice",
+        "question_text": "Which device compares two things directly ('time is a thief')?",
+        "options_json": [
+          "Metaphor",
+          "Simile",
+          "Hyperbole",
+          "Irony"
+        ],
+        "correct_answer": "Metaphor",
+        "accepted_answers_json": [
+          "Metaphor"
+        ],
+        "close_answers_json": [
+          "simile"
+        ]
+      },
+      {
+        "id": 12507,
+        "theme_id": 125,
+        "question_type": "true_false",
+        "question_text": "A simile uses \"like\" or \"as\" to compare things.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12508,
+        "theme_id": 125,
+        "question_type": "fill_blank",
+        "question_text": "Idiom: 'Take it with a grain of ___.'",
+        "options_json": [],
+        "correct_answer": "salt",
+        "accepted_answers_json": [
+          "salt"
+        ],
+        "close_answers_json": [
+          "sugar"
+        ]
+      },
+      {
+        "id": 12509,
+        "theme_id": 125,
+        "question_type": "multiple_choice",
+        "question_text": "What does 'steal someone's thunder' mean?",
+        "options_json": [
+          "Take credit for their idea",
+          "Beat them in a race",
+          "Rob their house",
+          "Lend them a hand"
+        ],
+        "correct_answer": "Take credit for their idea",
+        "accepted_answers_json": [
+          "Take credit for their idea",
+          "outshine someone"
+        ],
+        "close_answers_json": [
+          "rob"
+        ]
+      },
+      {
+        "id": 12510,
+        "theme_id": 125,
+        "question_type": "fill_blank",
+        "question_text": "Complete: 'The ball is in your ___.' (your turn to act)",
+        "options_json": [],
+        "correct_answer": "court",
+        "accepted_answers_json": [
+          "court"
+        ],
+        "close_answers_json": [
+          "hand"
+        ]
+      },
+      {
+        "id": 12511,
+        "theme_id": 125,
+        "question_type": "true_false",
+        "question_text": "\"A blessing in disguise\" describes something bad that turns out well.",
+        "options_json": [
+          "True",
+          "False"
+        ],
+        "correct_answer": "True",
+        "accepted_answers_json": [
+          "True",
+          "t",
+          "yes",
+          "correct",
+          "right",
+          "vrai"
+        ],
+        "close_answers_json": []
+      },
+      {
+        "id": 12512,
+        "theme_id": 125,
+        "question_type": "multiple_choice",
+        "question_text": "Which phrase means \"the largest part\"?",
+        "options_json": [
+          "The lion's share",
+          "The lions den",
+          "A lionheart",
+          "The lion's roar"
+        ],
+        "correct_answer": "The lion's share",
+        "accepted_answers_json": [
+          "The lion's share",
+          "the largest part"
+        ],
+        "close_answers_json": [
+          "smallest part"
+        ]
+      }
+    ]
+  }
+}

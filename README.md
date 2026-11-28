@@ -48,11 +48,12 @@
   - **B2 Avancé** (Idiomes animaliers, faux-amis)
   - **C1 Expert** (Grammaire avancée, nuances professionnelles)
   - **MISC — Silly Stuff 🤪** (Slang Gen-Z, mèmes, idioms animaliers, culture pop — ce n'est PAS un niveau CECRL)
+- **Pack de cours généré : 25 cours supplémentaires et 300 exercices**, répartis équitablement (5 cours / 60 questions par niveau A1, A2, B1, B2 et C1), avec une fiche de leçon pour chaque cours.
 - Barre de progression dynamique calculée en temps réel selon les thèmes complétés.
 
 ### 3. 🎯 3 Formats d'Exercices Interactifs
 - **QCM (Choix Multiples)** : Options tactiles avec retour haptique visuel.
-- **Phrases à Trous (Fill in the Blank)** : Champ de saisie avec **algorithme de Levenshtein** (tolérance intelligente aux fautes de frappe et synonymes proches).
+- **Phrases à Trous (Fill in the Blank)** : Correction souple — chaque exercice accepte **plusieurs réponses valides** (synonymes, variantes US/UK, contractions, ordre des mots) avec **crédit complet**, puis une tolérance **Levenshtein** pour les fautes de frappe (crédit partiel). Les réponses presque justes restent distinguées des réponses fausses.
 - **Vrai / Faux (True / False)** : Cartes interactives instantanées.
 
 ### 4. 📚 Mini-Cours de Grammaire Dédiés
@@ -84,6 +85,8 @@ project-english/
 ├── index.html               # Coquille modulaire de l'application (partials injectés)
 ├── login.html               # Page d'authentification dédiée (sign in / sign up / guest)
 ├── styles.css               # Feuille de style partagée (extraite de l'ancien index.html)
+├── generate_courses.js      # Génère data/courses.json depuis les blueprints (avec validation)
+├── seed_courses.js          # Insère/actualise le pack de cours dans PostgreSQL
 ├── server.js                # Serveur API REST Express + connexion PostgreSQL
 ├── schema.sql               # Schéma SQL de la base de données (tables, thèmes, questions)
 ├── package.json             # Configuration du projet Node.js et dépendances
@@ -96,6 +99,13 @@ project-english/
 │   ├── login.js             # Logique de login.html (auth + redirection)
 │   ├── app.js               # Moteur de quiz / audio / progression (session uniquement)
 │   └── tailwind-config.js   # Configuration Tailwind partagée
+│
+├── data/                    # Contenu généré (source de vérité des cours)
+│   ├── helpers.js           # Constructeurs d'exercices (MC / texte / vrai-faux / verbes)
+│   ├── blueprints-a.js      # Curateur des cours A1 & A2
+│   ├── blueprints-b.js      # Curateur des cours B1 & B2
+│   ├── blueprints-c.js      # Curateur des cours C1
+│   └── courses.json         # 25 cours / 300 exercices générés et validés
 │
 ├── partials/                # Vues HTML modulaires injectées dans index.html
 │   ├── header.html          # Barre supérieure (contrôles visibles si connecté)
@@ -160,7 +170,15 @@ Créez la base de données dans PostgreSQL puis importez le schéma :
 psql -U postgres -d baamboozle_english -f schema.sql
 ```
 
-### 5. Lancer l'application
+### 5. Générer et charger les cours supplémentaires (optionnel mais recommandé)
+Le pack `data/courses.json` est déjà fourni. Pour le régénérer depuis les blueprints puis l'insérer en base :
+```bash
+node generate_courses.js   # valide le contenu puis écrit data/courses.json
+node seed_courses.js       # 25 cours / 300 exercices dans PostgreSQL
+```
+Sans PostgreSQL, l'application utilise automatiquement ce même pack JSON en mode hors-ligne.
+
+### 6. Lancer l'application
 ```bash
 node server.js
 ```

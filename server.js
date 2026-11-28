@@ -44,8 +44,9 @@ async function ensureDatabaseSchema() {
         console.log('✅ PostgreSQL database initialized automatically with schema and seed data!');
       }
     } else {
-      // Ensure level column exists in themes table
+      // Keep older databases compatible with the new answer checking
       await pool.query("ALTER TABLE themes ADD COLUMN IF NOT EXISTS level VARCHAR(10) DEFAULT 'A1'");
+      await pool.query("ALTER TABLE exercises ADD COLUMN IF NOT EXISTS accepted_answers_json JSONB DEFAULT '[]'::jsonb");
     }
 
     // Playful themes (Gen-Z slang, memes, silly animal idioms, pop culture)
@@ -221,7 +222,8 @@ app.get('/api/themes/:id/exercises', async (req, res) => {
     }
 
     const exercisesRes = await pool.query(
-      `SELECT id, theme_id, question_type, question_text, options_json, correct_answer, close_answers_json
+      `SELECT id, theme_id, question_type, question_text, options_json, correct_answer,
+              accepted_answers_json, close_answers_json
        FROM exercises
        WHERE theme_id = $1
        ORDER BY id ASC`,

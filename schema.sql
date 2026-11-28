@@ -38,7 +38,8 @@ CREATE TABLE exercises (
     question_text TEXT NOT NULL,
     options_json JSONB DEFAULT '[]'::jsonb,
     correct_answer TEXT NOT NULL,
-    close_answers_json JSONB DEFAULT '[]'::jsonb
+    accepted_answers_json JSONB DEFAULT '[]'::jsonb,  -- equally valid variants (full credit)
+    close_answers_json JSONB DEFAULT '[]'::jsonb      -- near misses (partial credit)
 );
 
 -- 4. Table: scores
