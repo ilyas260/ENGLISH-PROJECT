@@ -160,14 +160,20 @@ cp .env.example .env
 Éditez le fichier `.env` :
 ```ini
 PORT=3000
-DATABASE_URL=postgres://postgres:votre_mot_de_passe@localhost:5432/baamboozle_english
+AUTH_SECRET=votre_secret_hmac_long_et_aleatoire
+PGHOST=localhost
+PGPORT=5432
+PGUSER=postgres
+PGPASSWORD=votre_mot_de_passe
+PGDATABASE=english_game
 ```
 
-### 4. Initialiser la Base de Données
-Créez la base de données dans PostgreSQL puis importez le schéma :
+### 4. Initialiser la Base de Données & les Données de Démo
+Créez la base de données dans PostgreSQL puis importez le schéma et les scripts :
 ```bash
-# Dans psql ou votre outil PostgreSQL préféré (pgAdmin, DBeaver)
-psql -U postgres -d baamboozle_english -f schema.sql
+psql -U postgres -d english_game -f schema.sql
+node scripts/tag_exercises.js
+node scripts/seed_teacher.js
 ```
 
 ### 5. Générer et charger les cours supplémentaires (optionnel mais recommandé)
@@ -202,13 +208,20 @@ Le schéma relationnel (`schema.sql`) est structuré autour de 4 tables principa
 | Méthode | Route | Description |
 |---|---|---|
 | `GET` | `/api/health` | Vérification de l'état du serveur et de PostgreSQL |
-| `POST` | `/api/auth/register` | Création d'un nouveau compte apprenant |
-| `POST` | `/api/auth/login` | Connexion et authentification utilisateur |
+| `POST` | `/api/auth/register` | Création d'un compte apprenant (renvoie `user` + `token`) |
+| `POST` | `/api/auth/login` | Connexion et authentification (renvoie `user` avec `role` + `token`) |
 | `GET` | `/api/themes` | Récupération de tous les thèmes avec compteurs |
 | `GET` | `/api/themes/:id/exercises` | Récupération des exercices d'un thème |
-| `POST` | `/api/scores/save` | Sauvegarde du score d'une session de jeu |
+| `POST` | `/api/scores` | Sauvegarde du score d'une session (identité vérifiée par token) |
+| `POST` | `/api/answers` | Journalisation par question (`answer_log`) pour comptes connectés |
+| `POST` | `/api/coach` | Correcteur de phrases anglaises libres |
 | `GET` | `/api/leaderboard` | Top 10 des meilleurs scores mondiaux |
-| `GET` | `/api/stickers` | Liste dynamique de tous les mèmes/stickers disponibles |
+| `GET` | `/api/stickers` | Liste dynamique des mèmes/stickers disponibles |
+| `GET` | `/api/teacher/overview` | KPI, activité, répartition CECRL, heatmap, alertes |
+| `GET` | `/api/teacher/students` | Liste des étudiants (recherche, tri, filtre, sparklines) |
+| `GET` | `/api/teacher/students/:id` | Fiche complète étudiant + analyse générale automatique |
+| `GET/POST` | `/api/teacher/classes` | Gestion des classes et ajout d'étudiants |
+| `GET` | `/api/teacher/export?format=csv` | Export CSV des résultats de la classe |
 
 ---
 
@@ -216,10 +229,25 @@ Le schéma relationnel (`schema.sql`) est structuré autour de 4 tables principa
 
 Pour tester immédiatement l'application sans inscription manuelle :
 
-| Rôle | Identifiant | Mot de passe |
-|---|---|---|
-| **Compte Démo** | `MemeMaster` | `123456` |
-| **Accès Invité** | Cliquez sur *"Continue as Guest"* (sans mot de passe) |
+| Rôle | Identifiant | Mot de passe | Interface |
+|---|---|---|---|
+| **Professeur Démo** | `prof.sarah` | `Teacher2026!` | `teacher.html` |
+| **Étudiant Démo** | `MemeMaster` | `123456` | `index.html` |
+| **Accès Invité** | *"Play As Guest"* | — | `index.html` (hors ligne) |
+
+---
+
+## ✅ Checklist de Tests Manuels
+
+1. **Sécurité fichiers statiques** : vérifier que `/.env`, `/server.js`, `/schema.sql` et `/.git/HEAD` renvoient `404`.
+2. **Contrôle d'accès par rôle** :
+   - Se connecter avec `MemeMaster` → redirigé vers `index.html` ; tenter d'ouvrir `teacher.html` → redirigé vers `index.html`.
+   - Appeler `GET /api/teacher/overview` avec le token étudiant → statut HTTP `403`.
+3. **Espace Professeur** :
+   - Se connecter avec `prof.sarah` / `Teacher2026!` → redirigé vers `teacher.html`.
+   - Tester le sélecteur de période (`7j` / `30j` / `90j`), la recherche étudiant, le filtre par niveau et le tri.
+   - Ouvrir une fiche étudiant → vérifier le radar de compétences, l'analyse générale automatique, l'ajout d'une note et l'export PDF (`Ctrl+P` / bouton PDF).
+   - Tester l'export CSV depuis l'onglet **Rapports**.
 
 ---
 

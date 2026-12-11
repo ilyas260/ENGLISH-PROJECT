@@ -3,17 +3,22 @@
 -- Massive Pack: Grammar Lessons + Tenses + Cats & Dogs + Streamers (140 Questions!)
 -- ====================================================================
 
+DROP TABLE IF EXISTS teacher_notes CASCADE;
+DROP TABLE IF EXISTS answer_log CASCADE;
+DROP TABLE IF EXISTS class_students CASCADE;
+DROP TABLE IF EXISTS classes CASCADE;
 DROP TABLE IF EXISTS scores CASCADE;
 DROP TABLE IF EXISTS exercises CASCADE;
 DROP TABLE IF EXISTS themes CASCADE;
 DROP TABLE IF EXISTS users CASCADE;
 
--- 1. Table: users
+-- 1. Table: users (with role: student | teacher | admin)
 CREATE TABLE users (
     id SERIAL PRIMARY KEY,
     username VARCHAR(50) UNIQUE NOT NULL,
     email VARCHAR(100) UNIQUE NOT NULL,
     password_hash VARCHAR(255) NOT NULL,
+    role VARCHAR(20) NOT NULL DEFAULT 'student',
     total_score INT DEFAULT 0,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
 );
@@ -30,7 +35,7 @@ CREATE TABLE themes (
     level VARCHAR(10) DEFAULT 'A1'
 );
 
--- 3. Table: exercises
+-- 3. Table: exercises (with skill_tag and pedagogical explanation)
 CREATE TABLE exercises (
     id SERIAL PRIMARY KEY,
     theme_id INT REFERENCES themes(id) ON DELETE CASCADE,
@@ -38,8 +43,9 @@ CREATE TABLE exercises (
     question_text TEXT NOT NULL,
     options_json JSONB DEFAULT '[]'::jsonb,
     correct_answer TEXT NOT NULL,
-    accepted_answers_json JSONB DEFAULT '[]'::jsonb,  -- equally valid variants (full credit)
-    close_answers_json JSONB DEFAULT '[]'::jsonb      -- near misses (partial credit)
+    close_answers_json JSONB DEFAULT '[]'::jsonb,
+    skill_tag VARCHAR(50) DEFAULT 'vocabulary',
+    explanation TEXT
 );
 
 -- 4. Table: scores
@@ -49,6 +55,47 @@ CREATE TABLE scores (
     theme_id INT REFERENCES themes(id) ON DELETE CASCADE,
     score INT NOT NULL DEFAULT 0,
     played_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 5. Table: classes & class_students (Teacher class management)
+CREATE TABLE classes (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(120) NOT NULL,
+    teacher_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE class_students (
+    class_id INT NOT NULL REFERENCES classes(id) ON DELETE CASCADE,
+    user_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    joined_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (class_id, user_id)
+);
+
+-- 6. Table: answer_log (Per-question diagnostic telemetry)
+CREATE TABLE answer_log (
+    id SERIAL PRIMARY KEY,
+    user_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    exercise_id INT REFERENCES exercises(id) ON DELETE SET NULL,
+    theme_id INT REFERENCES themes(id) ON DELETE SET NULL,
+    user_answer TEXT,
+    result VARCHAR(15) NOT NULL CHECK (result IN ('correct', 'close', 'wrong')),
+    interlanguage_type VARCHAR(50),
+    interlanguage_detail TEXT,
+    time_spent_ms INT DEFAULT 0,
+    answered_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX idx_answer_log_user_time ON answer_log(user_id, answered_at DESC);
+CREATE INDEX idx_answer_log_exercise ON answer_log(exercise_id);
+
+-- 7. Table: teacher_notes
+CREATE TABLE teacher_notes (
+    id SERIAL PRIMARY KEY,
+    teacher_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    student_id INT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    note TEXT NOT NULL,
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
 );
 
 -- ====================================================================
@@ -126,8 +173,8 @@ INSERT INTO themes (id, title, description, color_theme, icon, lesson_title, les
 <p>• <b>"Every dog has its day"</b> = Everyone will experience success or good luck at least once.</p>
 <p>• <b>"Underdog"</b> = The person expected to lose who surprises everyone.</p>'),
 
-(5, 'Internet Slang & Gen-Z Talk (Sabiri & Jamal Alpha Edition)', 
- 'Learn the viral talk: Rizz, No Cap, GOAT, Cook, Sus, Bet, and stream memes!', 
+(5, 'Internet Slang & Gen-Z Talk (UK & US Memes Edition)', 
+ 'Learn the viral talk: Rizz, No Cap, GOAT, Cook, Sus, Bet, and UK/US memes!', 
  'purple', 'fa-fire',
  'Lesson 5: Gen-Z & Streamer Slang Dictionary',
  '<h3>🔥 The Modern Streamer & Gen-Z Vocabulary</h3>

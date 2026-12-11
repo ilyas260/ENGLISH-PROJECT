@@ -33,7 +33,8 @@
   function finishLogin(user) {
     localStorage.setItem(USER_KEY, JSON.stringify(user));
     sfx('playSuccessSound');
-    window.location.replace('index.html');
+    const target = (user && (user.role === 'teacher' || user.role === 'admin')) ? 'teacher.html' : 'index.html';
+    window.location.replace(target);
   }
 
   async function postJSON(url, body) {
@@ -110,7 +111,7 @@
         const password = ($('loginCardPassword') || {}).value || '';
         try {
           const data = await postJSON('/api/auth/login', { login, password });
-          finishLogin({ ...data.user, isGuest: false });
+          finishLogin({ ...data.user, token: data.token, isGuest: false });
         } catch (err) {
           sfx('playWrongSound');
           showAlert(err.message || 'Unable to reach the server. You can play as guest below.');
@@ -129,7 +130,7 @@
         const password = ($('regCardPassword') || {}).value || '';
         try {
           const data = await postJSON('/api/auth/register', { username, email, password });
-          finishLogin({ ...data.user, isGuest: false });
+          finishLogin({ ...data.user, token: data.token, isGuest: false });
         } catch (err) {
           sfx('playWrongSound');
           showAlert(err.message || 'Unable to reach the server. Please try again.');

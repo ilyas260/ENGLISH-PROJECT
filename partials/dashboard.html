@@ -212,6 +212,95 @@
       </div>
 
       <!-- ============================================================== -->
+      <!-- SECTION: MINI-JEUX ARCADE & LABO AVANCÉ                        -->
+      <!-- ============================================================== -->
+      <div class="mb-8 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm sm:text-base font-extrabold text-slate-900" data-i18n="arcade.sectionTitle">
+              Mini-Jeux & Labo Avancé
+            </h3>
+            <p class="text-[11px] text-slate-400 font-medium" data-i18n="arcade.sectionSub">
+              5 modes de jeu rapides, correcteur de phrases et test de niveau CECRL.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button id="btnOpenCoach" class="px-3.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200/80 text-xs font-bold inline-flex items-center gap-1.5 transition-all cursor-pointer">
+              <i class="fa-solid fa-wand-magic-sparkles text-xs"></i>
+              <span data-i18n="coach.btnOpen">Correcteur de phrases</span>
+            </button>
+            <button id="btnOpenPlacement" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold inline-flex items-center gap-1.5 transition-all cursor-pointer shadow-xs">
+              <i class="fa-solid fa-compass text-xs"></i>
+              <span data-i18n="placement.btnOpen">Test de niveau</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+          <!-- Game 1: Speed Round -->
+          <button class="arcade-launch-btn text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-xs hover:shadow-card hover:border-rose-200 hover:-translate-y-0.5 transition-all cursor-pointer group" data-game="speed">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-xl bg-rose-50 border border-rose-100 flex items-center justify-center text-rose-600 text-sm">
+                <i class="fa-solid fa-stopwatch"></i>
+              </div>
+              <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-rose-50 text-rose-600 border border-rose-100">60s</span>
+            </div>
+            <h4 class="text-xs font-black text-slate-900 group-hover:text-rose-600 transition-colors" data-i18n="arcade.speedTitle">Speed Round</h4>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5 truncate" data-i18n="arcade.speedSub">Chrono 60 secondes</p>
+          </button>
+
+          <!-- Game 2: Memory Match -->
+          <button class="arcade-launch-btn text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-xs hover:shadow-card hover:border-indigo-200 hover:-translate-y-0.5 transition-all cursor-pointer group" data-game="memory">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600 text-sm">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-600 border border-indigo-100" data-i18n="arcade.pairsTag">Paires</span>
+            </div>
+            <h4 class="text-xs font-black text-slate-900 group-hover:text-indigo-600 transition-colors" data-i18n="arcade.memoryTitle">Memory</h4>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5 truncate" data-i18n="arcade.memorySub">Mots & verbes irréguliers</p>
+          </button>
+
+          <!-- Game 3: Word Scramble / Hangman -->
+          <button class="arcade-launch-btn text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-xs hover:shadow-card hover:border-amber-200 hover:-translate-y-0.5 transition-all cursor-pointer group" data-game="scramble">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-xl bg-amber-50 border border-amber-100 flex items-center justify-center text-amber-600 text-sm">
+                <i class="fa-solid fa-font"></i>
+              </div>
+              <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-100" data-i18n="arcade.vocabTag">Mots</span>
+            </div>
+            <h4 class="text-xs font-black text-slate-900 group-hover:text-amber-600 transition-colors" data-i18n="arcade.scrambleTitle">Word Scramble & Pendu</h4>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5 truncate" data-i18n="arcade.scrambleSub">Deviner lettre par lettre</p>
+          </button>
+
+          <!-- Game 4: Sentence Builder -->
+          <button class="arcade-launch-btn text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-xs hover:shadow-card hover:border-emerald-200 hover:-translate-y-0.5 transition-all cursor-pointer group" data-game="builder">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 text-sm">
+                <i class="fa-solid fa-cubes"></i>
+              </div>
+              <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-100" data-i18n="arcade.grammarTag">Syntaxe</span>
+            </div>
+            <h4 class="text-xs font-black text-slate-900 group-hover:text-emerald-600 transition-colors" data-i18n="arcade.builderTitle">Sentence Builder</h4>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5 truncate" data-i18n="arcade.builderSub">Remettre dans l'ordre</p>
+          </button>
+
+          <!-- Game 5: Listening Quiz -->
+          <button class="arcade-launch-btn text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-xs hover:shadow-card hover:border-sky-200 hover:-translate-y-0.5 transition-all cursor-pointer group col-span-2 sm:col-span-1" data-game="listening">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-600 text-sm">
+                <i class="fa-solid fa-headphones"></i>
+              </div>
+              <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-100">Audio</span>
+            </div>
+            <h4 class="text-xs font-black text-slate-900 group-hover:text-sky-600 transition-colors" data-i18n="arcade.listeningTitle">Listening Quiz</h4>
+            <p class="text-[11px] text-slate-400 font-medium mt-0.5 truncate" data-i18n="arcade.listeningSub">Écouter & écrire</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- ============================================================== -->
       <!-- MAIN 2-COLUMN SECTION: LESSONS (LEFT) & WIDGETS (RIGHT)        -->
       <!-- ============================================================== -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-8">

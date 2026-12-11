@@ -198,6 +198,16 @@
     }
     .anim-check { animation: checkIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
 
+    /* ============================================================
+       TEACHER DASHBOARD: PRINT (PDF EXPORT) & DARK MODE SUPPORT
+    ============================================================ */
+    @media print {
+      .no-print { display: none !important; }
+      body, .teacher-body { background: #FFFFFF !important; color: #0F172A !important; }
+      .lg\:pl-64 { padding-left: 0 !important; }
+      .print-break-inside-avoid { break-inside: avoid; }
+    }
+
     /* Auth section full-page layout */
     #authSection {
       min-height: calc(100vh - 120px);

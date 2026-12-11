@@ -26,8 +26,8 @@ const state = {
   maxStreak: 0,
   stickers: {
     correct: [
-      '/assets/stickers/correct/kam_saharna_graduation.jpg',
-      '/assets/stickers/correct/achraf_laugh.jpg',
+      '/assets/stickers/correct/obama_mic_drop.gif',
+      '/assets/stickers/correct/borat_great_success.gif',
       '/assets/stickers/correct/popcat.gif',
       '/assets/stickers/correct/dicaprio_toast.gif',
       '/assets/stickers/correct/pinterest_1149684611123917780.mp4'
@@ -39,8 +39,8 @@ const state = {
       '/assets/stickers/close/pinterest_850969292106372554.mp4'
     ],
     wrong: [
-      '/assets/stickers/wrong/rabi_yehdik.jpg',
-      '/assets/stickers/wrong/ali_rabie_disaster.jpg',
+      '/assets/stickers/wrong/gordon_idiot_sandwich.gif',
+      '/assets/stickers/wrong/darth_vader_no.gif',
       '/assets/stickers/wrong/steve_carell_no.gif',
       '/assets/stickers/wrong/confused_travolta.gif',
       '/assets/stickers/wrong/pinterest_880876008353183755.mp4'
@@ -287,35 +287,35 @@ const FALLBACK_EXERCISES = {
   ]
 };
 
-// Funny Punchlines for Meme Reactions (featuring Sabyry, VodkaFunky, Jamal Alpha, Pinterest Memes, Cats & Dogs)
+// Funny Punchlines & Jokes for Reactions (UK & US Humor, Pop Culture & Grammar Puns)
 const REACTION_MESSAGES = {
   correct: [
-    { title: 'كم سهرنا من الليالي! 🎓😂', feedback: 'اووووي هههههها! Hard work and studying paid off! Flawless 200 IQ English!' },
-    { title: 'VODKAFUNKY HYPE! 🔥🎉', feedback: 'Bobony family in the house! 200 IQ English masterclass!' },
-    { title: 'SABYRY LAUGH OF VICTORY! 😂👑', feedback: 'Nari nari! Sabyry is screaming of joy on stream! Clean hit!' },
-    { title: 'JAMAL ALPHA APPROVED! 👑✨', feedback: 'Storytelling masterclass! You answered like an English legend!' },
-    { title: 'RONALDO SIUUU! ⚽⭐', feedback: 'Simplesmente o melhor! Flawless English grammar!' },
-    { title: 'CAT VIBING TO 200 IQ! 🐱🎧', feedback: 'Look at that cat grooving to your flawless English grammar!' },
-    { title: 'DOGE GIVING THUMBS UP! 🐶👍', feedback: 'Much smart! Very correct! Infinite English rizz!' },
-    { title: 'PURE GENIUS! 🏆', feedback: 'No cap, you have that infinite English rizz!' }
+    { title: 'SHAKESPEARE JUST CLAPPED! 🎭👏', feedback: 'Even the Queen\'s English got upgraded! Pure 200 IQ brilliance!' },
+    { title: 'STRAIGHT OUTTA OXFORD! 🎓☕', feedback: 'Splendid! Time to celebrate with a proper cup of tea!' },
+    { title: 'HOLLYWOOD BLOCKBUSTER! 🎬🌟', feedback: 'And the Oscar for Best English Grammar goes to... YOU!' },
+    { title: 'PROPER BRILLIANT, MATE! 🇬🇧🔥', feedback: 'Biggest W in London! Not a single crumb left on the plate!' },
+    { title: 'TOUCHDOWN! 🇺🇸🏈', feedback: 'Straight down the field! Nothing but net on that English question!' },
+    { title: 'ROYAL GUARD APPROVED! 💂‍♂️✨', feedback: 'You actually made a Buckingham Palace guard crack a smile!' },
+    { title: 'GORDON RAMSAY IS IMPRESSED! 👨‍🍳🔥', feedback: 'Finally, some delicious, well-seasoned English grammar!' },
+    { title: 'PURE GENIUS! NO CAP! 🏆', feedback: 'Broadway called—they want your flawless vocabulary on stage!' }
   ],
   close: [
-    { title: 'VODKAFUNKY THINKING... 🤔', feedback: 'Chouf chouf, so close! Just a tiny typo, awarded +50 points!' },
-    { title: 'SABYRY IN DOUBT! 🤏', feedback: 'Almost had it in the bag! Right vibe, just check your spelling!' },
-    { title: 'DOG SIDE-EYE ALERT! 👀🐶', feedback: 'That dog is looking at your typo! Right idea, +50 points awarded!' },
-    { title: 'CAT DOING CONFUSED MATH! 🐱➗', feedback: 'Calculation almost perfect! Just a small spelling slip!' },
-    { title: 'JAMAL ALPHA: WAIT A MINUTE... 🧐', feedback: 'So close! Just a minor spelling typo! Awarded +50 points!' }
+    { title: 'SO CLOSE, MATE! ☕🤏', feedback: 'Almost spilled the tea! Just a tiny spelling slip—+50 points!' },
+    { title: 'NEARLY A HOME RUN! ⚾👀', feedback: 'Hit the foul pole! Right idea, just check one little letter!' },
+    { title: 'SHERLOCK IS SQUINTING... 🕵️‍♂️🔍', feedback: 'Elementary mistake! Almost solved the whole mystery—+50 pts!' },
+    { title: 'WAIT A NEW YORK MINUTE! 🚕🤔', feedback: 'You almost beat the traffic! Tiny typo spotted, +50 points awarded!' },
+    { title: 'MIND THE GAP! 🚇😅', feedback: 'Almost caught the London Underground! Check your spelling next stop!' }
   ],
   wrong: [
-    { title: 'أنا عملت مصيبة! 🤦‍♂️😂', feedback: 'Ali Rabie style! Huge catastrophe committed on the English language! 0 points!' },
-    { title: 'يا خويا واش نقلك... 🤦‍♂️💀', feedback: 'ربي يهديك نشالله! Total disaster for English grammar! Zero points!' },
-    { title: 'RABI YEHDIK NCHALLAH! 🤦‍♂️', feedback: 'Even the ancestors are crying tears of despair at that answer!' },
-    { title: 'VODKAFUNKY RAGE! 🤬💥', feedback: 'Wili wili! Vodka is throwing his headset on stream! Emotional damage!' },
-    { title: 'SABYRY SCREAM! 😱💀', feedback: 'Mochkila kbira! Sabyry can\'t believe that answer! 0 points!' },
-    { title: 'JAMAL ALPHA SHOCKED! 😱💀', feedback: 'Mochkila hadi! Even the best storytelling couldn\'t save that answer!' },
-    { title: 'CRYING CAT MEME! 😿💔', feedback: 'The kitten is crying tears of grammatical sadness!' },
-    { title: 'DOGE BONK! 🐕💥', feedback: 'Emotional damage! Go straight to grammar jail!' },
-    { title: 'EMOTIONAL DAMAGE! 💀', feedback: 'Critical hit! Zero points awarded on this one!' }
+    { title: 'GORDON RAMSAY: IT\'S RAW! 👨‍🍳💥', feedback: 'Where is the grammar sauce?! Straight back to English kitchen!' },
+    { title: 'SHAKESPEARE LEFT THE CHAT! 💀📜', feedback: 'To be or not to be... definitely NOT that answer! 0 points!' },
+    { title: 'HOUSTON, WE HAVE A PROBLEM! 🚀😱', feedback: 'Grammar orbit lost! Abort mission and try the next one!' },
+    { title: 'BIG BEN JUST STOPPED! 🕰️🤦‍♂️', feedback: 'That answer shocked all of London! Zero points this round!' },
+    { title: 'CALL 911 FOR GRAMMAR! 🚨🇺🇸', feedback: 'Someone just broke three English laws in a single click! 0 points!' },
+    { title: 'TEA HAS BEEN SPILLED! ☕💔', feedback: 'Not even a biscuit can fix that answer, mate! Zero points!' },
+    { title: 'FLORIDA MAN ENERGY! 🐊😂', feedback: 'Bold, chaotic, and completely wrong! Better luck next round!' },
+    { title: 'EMOTIONAL DAMAGE! 💀', feedback: 'Critical hit! Even autocorrect gave up on that one!' },
+    { title: 'STRAIGHT TO GRAMMAR JAIL! 🚓⚖️', feedback: 'Do not pass Go, do not collect 100 points!' }
   ]
 };
 
@@ -345,7 +345,7 @@ function resetSessionHistories() {
 
 function getUniqueSticker(category) {
   const allStickers = state.stickers[category] || [];
-  if (allStickers.length === 0) return '/assets/stickers/correct/achraf_laugh.jpg';
+  if (allStickers.length === 0) return '/assets/stickers/correct/dicaprio_toast.gif';
 
   let available = allStickers.filter(s => !stickerHistory[category].includes(s));
   if (available.length === 0) {
@@ -888,10 +888,15 @@ async function saveScoreToBackend(themeId, score) {
     score: score
   };
 
+  const headers = { 'Content-Type': 'application/json' };
+  if (state.currentUser && state.currentUser.token && !state.currentUser.isGuest) {
+    headers.Authorization = `Bearer ${state.currentUser.token}`;
+  }
+
   try {
     const res = await fetch(`${API_BASE}/api/scores`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers,
       body: JSON.stringify(payload)
     });
     if (res.ok) {
@@ -1798,6 +1803,7 @@ function renderCurrentQuestion() {
   }
 
   updateQuizHeaderStats();
+  state.questionStartTime = Date.now();
   if (DOM.questionCard) DOM.questionCard.classList.remove('shake-card');
   if (DOM.questionPrompt) DOM.questionPrompt.textContent = exercise.question_text;
   if (DOM.answerArea) DOM.answerArea.innerHTML = '';
@@ -1958,6 +1964,25 @@ function renderTrueFalse(exercise) {
 function handleAnswerSubmission(userAnswer) {
   const exercise = state.exercises[state.currentIndex];
   const verdict = evaluateAnswer(userAnswer, exercise);
+  const timeSpentMs = state.questionStartTime ? (Date.now() - state.questionStartTime) : 0;
+
+  // Log per-question answer for registered users (skip guests & offline)
+  if (state.currentUser && !state.currentUser.isGuest && state.currentUser.token) {
+    fetch(`${API_BASE}/api/answers`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${state.currentUser.token}`
+      },
+      body: JSON.stringify({
+        exerciseId: exercise.id || null,
+        themeId: state.currentTheme ? state.currentTheme.id : null,
+        userAnswer: String(userAnswer ?? ''),
+        result: verdict,
+        timeSpentMs
+      })
+    }).catch(() => {});
+  }
 
   let pointsAwarded = 0;
   let punchline = null;
